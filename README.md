@@ -3,6 +3,8 @@
 **P2P 線上 TRPG 跑團工具**  
 **A peer-to-peer virtual tabletop for roleplaying games**
 
+![OpenKeg Preview Image](images/PreviewImage.png)
+
 For Windows x64
 
 本專案使用 Codex 製作。  
