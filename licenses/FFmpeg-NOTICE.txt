@@ -1,0 +1,29 @@
+FFmpeg shared runtime notice (OpenKeg 0.37.1, 2026-12-01)
+
+This portable directory includes unmodified FFmpeg/ffprobe and their shared libraries.
+Version: n9.1-7-gb19b76de55, Windows x64, FFmpeg-Builds LGPL shared build.
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.
+FFmpeg: https://ffmpeg.org/
+
+The FFmpeg build reports GNU LGPL version 3 or later. Its license text is in
+FFmpeg-LICENSE.txt; the referenced GPLv3 text is included as GPLv3.txt.
+The source of FFmpeg at the matching commit is included in
+FFmpeg-source-b19b76de55.tar.gz. The matching provider build scripts and dependency
+recipes are in FFmpeg-build-recipes-c749f2e.zip. The recipes name upstream sources,
+versions, patches and build options for bundled dependencies.
+
+Upstream source: https://github.com/FFmpeg/FFmpeg/tree/b19b76de5528db185d0887a931957afbb16d3194
+Build recipe source: https://github.com/FFmpeg-Builds/FFmpeg-Builds/tree/c749f2e6531ef8ff4b83c5babe7af739d5243aa6
+Provider release: https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-30-12-45
+Archive SHA256: 6a8af335105d39a89a4314b03d913e5e2d37a54301ba3c88e9d4a02b04fdced7
+
+The app calls the fixed executable using an argument array and a pipe-only media
+input. It does not load the decoder into the JavaScript program. No original
+music is modified and no third-party sample music is distributed.
+
+You can inspect/change the app's plain-text source. For an intentionally modified
+replacement decoder, update the executable/DLL SHA256 pins in src/media-runtime.json
+after reviewing the replacement; the integrity check is not a signature or a
+restriction on modification. Keep the matching licenses, source and build information
+when redistributing a changed runtime. The OpenKeg application has its own MIT license
+in LICENSE.txt.

@@ -1,0 +1,349 @@
+/* ADR0023c: compact typography/vertical density. The base stylesheet retains original rem geometry.
+   This layer may be synchronously disabled only while measuring auto-sized window bounds, before paint.
+   Text reduction is4 CSS px with a10px floor; vertical whitespace is at most half its original value. */
+:root {
+  --template-row-height: 270px;
+  --template-title-size: max(var(--text-min), calc(1.25rem - var(--text-reduction)));
+  --template-formula-height: 2rem;
+  --text-reduction: 4px;
+  --text-min: 10px;
+  --text-body: max(var(--text-min), calc(1rem - var(--text-reduction)));
+  --text-line: 1.1;
+  --paragraph-line: 1.2;
+  --vertical-density: 0.5;
+  --title: max(var(--text-min), calc(clamp(1.5rem, 2.6vw, 2.8rem) - var(--text-reduction)));
+  --chat-sender-size: max(var(--text-min), calc(0.75rem - var(--text-reduction)));
+}
+.template-library,
+.template-editor {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.template-library-entry {
+  gap: calc(var(--space) * var(--vertical-density)) var(--space);
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.template-label {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.template-cell {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.template-add-column {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.template-preview-cell {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.template-preview-cell h2 {
+  font-size: max(var(--text-min), calc(1rem - var(--text-reduction)));
+}
+.scene-tabs {
+  gap: calc(var(--scene-control-gap) * var(--vertical-density)) var(--scene-control-gap);
+}
+.scene-menu {
+  gap: calc(var(--scene-control-gap) * var(--vertical-density)) var(--scene-control-gap);
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.scene-rename {
+  gap: calc(var(--scene-control-gap) * var(--vertical-density)) var(--scene-control-gap);
+}
+#scene-controls {
+  gap: calc(var(--scene-control-gap) * var(--vertical-density)) var(--scene-control-gap);
+}
+body {
+  font-size: var(--text-body);
+  line-height: var(--text-line);
+}
+button,
+select {
+  padding: calc(0.65rem * var(--vertical-density)) 0.8rem;
+}
+h1 {
+  line-height: var(--text-line);
+}
+h2 {
+  font-size: max(var(--text-min), calc(1.05rem - var(--text-reduction)));
+}
+p {
+  line-height: var(--paragraph-line);
+  margin-block: 0.3em;
+}
+.header {
+  gap: calc(var(--space) * var(--vertical-density)) var(--space);
+}
+.quiet {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+  font-size: max(var(--text-min), calc(0.9rem - var(--text-reduction)));
+}
+.choices {
+  gap: calc(var(--space) * var(--vertical-density)) var(--space);
+}
+.choice {
+  font-size: max(var(--text-min), calc(1.3rem - var(--text-reduction)));
+  padding: calc(1.8rem * var(--vertical-density)) var(--space);
+}
+.availability {
+  font-size: max(var(--text-min), calc(0.85rem - var(--text-reduction)));
+}
+.footer {
+  gap: calc(var(--space) * var(--vertical-density)) var(--space);
+}
+.notification {
+  font-size: max(var(--text-min), calc(0.9rem - var(--text-reduction)));
+}
+.language {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.panel {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.workspace {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.message-row {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.system-tabs {
+  gap: 0.125rem 0.25rem;
+}
+.system-tabs button {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+  font-size: max(var(--text-min), calc(0.9rem - var(--text-reduction)));
+}
+.panel-content {
+  margin-top: calc(var(--space) * var(--vertical-density));
+}
+.scene-tabs {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.scene-load-overlay {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.scene-hud,
+.scene-readout {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.scene-image-label {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.camera-buttons {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.camera-buttons button {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.floor-control {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+  padding-block: calc(var(--small-space) * var(--vertical-density));
+}
+.camera-focus {
+  margin-block: calc(var(--small-space) * var(--vertical-density));
+}
+.camera-spacing {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.toolbar {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.toolbar button {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.actions {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.room-field {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+  margin: calc(var(--room-margin) * var(--vertical-density)) 0;
+}
+.room-field input,
+.room-field textarea {
+  padding: calc(var(--room-padding) * var(--vertical-density)) var(--room-padding);
+}
+.people-list li {
+  margin-block: calc(var(--room-margin) * var(--vertical-density));
+}
+.participant-status {
+  margin-block: calc(var(--room-gap) * var(--vertical-density));
+}
+.participant-code {
+  margin-block: calc(var(--room-margin) * var(--vertical-density));
+}
+.network-status {
+  margin-block: calc(var(--room-margin) * var(--vertical-density));
+  padding: calc(var(--room-padding) * var(--vertical-density)) var(--room-padding);
+}
+#chat-region {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+.chat-message {
+  padding-block: calc(var(--room-gap) * var(--vertical-density));
+}
+.chat-compose {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+.chat-input {
+  padding: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+.chat-compose button {
+  padding: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+.dice-composer {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+.dice-grid {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.dice-constant {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+#roll-region {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+.dice-animation {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+  padding: calc(var(--room-padding) * var(--vertical-density)) var(--room-padding);
+}
+:root {
+  --editor-button-height: 1.5rem;
+}
+.editor-toolbar {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.editor-body {
+  gap: calc(var(--space) * var(--vertical-density)) var(--space);
+}
+.editor-sidebar label {
+  gap: calc(var(--editor-label-gap) * var(--vertical-density)) var(--editor-label-gap);
+}
+.card-titlebar {
+  gap: calc(var(--card-margin) * var(--vertical-density)) var(--card-margin);
+}
+.card-field {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.card-cell {
+  padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+.card-cell textarea {
+  min-height: 60px;
+}
+.card-formula {
+  font-size: max(var(--text-min), calc(1.2rem - var(--text-reduction)));
+}
+.card-list-row {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+  padding-block: calc(var(--small-space) * var(--vertical-density));
+}
+.card-content-actions {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+  margin-block: calc(var(--card-margin) * var(--vertical-density));
+}
+.card-image-preview {
+  margin-block: calc(var(--card-margin) * var(--vertical-density));
+}
+@media (max-width: 700px) {
+  .map-editor-window {
+    padding: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+  }
+}
+.token-menu,
+.object-menu {
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+  padding: calc(var(--room-padding) * var(--vertical-density)) var(--room-padding);
+}
+.token-health {
+  padding: calc(var(--room-padding) * var(--vertical-density) * var(--vertical-density))
+    calc(var(--room-padding) * var(--vertical-density)); /* Keep the existing paper/border in a shallow single-row panel. */
+}
+.token-health-form {
+  gap: calc(var(--small-space) * var(--vertical-density)) var(--small-space);
+}
+
+.workspace,
+.message-row {
+  gap: var(--small-space);
+}
+
+/* Measured legacy outer bounds preserve form/dialog size while dense children display more content. */
+dialog,
+.room-page > .panel {
+  width: var(--preserved-panel-width, auto);
+  height: var(--preserved-panel-height, auto);
+}
+.language select {
+  width: var(--preserved-panel-width, auto);
+}
+
+/* Shell reservations preserve sibling panel allocations even when legacy translations wrap. */
+.frame > .header,
+.frame > .footer {
+  height: var(--preserved-panel-height, auto);
+}
+small {
+  font-size: var(--chat-sender-size);
+}
+h1 {
+  margin-block: calc(var(--space) * var(--vertical-density));
+}
+h2 {
+  margin-bottom: calc(var(--small-space) * var(--vertical-density));
+  padding-bottom: calc(var(--small-space) * var(--vertical-density));
+}
+
+/* Original measured inline allocation is independent of compact font metrics. */
+button {
+  inline-size: var(--preserved-button-width, auto);
+  max-inline-size: min(var(--preserved-button-width, 100%), 100%);
+}
+
+/* Measured button widths must not be redistributed by flex shrinking after typography changes. */
+button {
+  flex-shrink: 0;
+}
+
+/* Scene-only overlay controls wrap without overlapping the anonymous focus-text item. */
+.scene-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(var(--room-gap) * var(--vertical-density)) var(--room-gap);
+}
+.chat-compose {
+  align-items: center;
+}
+
+/* ADR0023d: workspace-specific exceptions to the earlier outer-size preservation. */
+.workspace-frame > .header {
+  height: auto;
+  flex: 0 0 auto;
+  padding-block: calc(var(--small-space) * var(--vertical-density));
+}
+.toolbar > button {
+  inline-size: 100%;
+  max-inline-size: 100%;
+}
+.floor-mode-label,
+.camera-spacing > label {
+  display: grid;
+  gap: var(--control-label-gap);
+}
+.card-create-dialog {
+  width: min(90vw, max(var(--card-create-min-width), var(--card-create-width)));
+  height: min(85vh, max(var(--card-create-min-height), var(--card-create-height)));
+  max-width: 90vw;
+}
+.card-create-dialog .card-template-preview {
+  flex: 1 1 auto;
+  min-height: 0;
+  max-height: none;
+  overflow: auto;
+}
+.card-create-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--small-space) * var(--vertical-density));
+}
+.card-create-dialog > :not(.card-template-preview) {
+  flex-shrink: 0;
+}

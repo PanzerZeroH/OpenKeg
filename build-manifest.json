@@ -1,0 +1,204 @@
+{
+  "version": "1.0.3",
+  "runtime": "26.14.0",
+  "platform": "win-x64",
+  "runtimeSha256": "14c768f33959dd5678c37be4d8c31784f6821dedd3b7fe49831858d6d1345623",
+  "dependencies": {
+    "selfsigned": "5.5.0",
+    "sharp": "0.35.6",
+    "three": "0.187.0"
+  },
+  "license": "MIT",
+  "protocolVersion": 1,
+  "productionDependencies": {
+    "node_modules/@img/colour": {
+      "version": "1.1.0",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@img/colour/-/colour-1.1.0.tgz",
+      "integrity": "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="
+    },
+    "node_modules/@img/sharp-win32-x64": {
+      "version": "0.35.6",
+      "license": "Apache-2.0 AND LGPL-3.0-or-later",
+      "source": "https://registry.npmjs.org/@img/sharp-win32-x64/-/sharp-win32-x64-0.35.6.tgz",
+      "integrity": "sha512-EUgDbmorr4LYwGXHxhioVad3HkCu3kFVuuDzIQqEKrk6XwOCxXEIgqQchMdZpzfb1rnWLa/jDlC2ZLU5hz6zNQ=="
+    },
+    "node_modules/@noble/hashes": {
+      "version": "1.8.0",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@noble/hashes/-/hashes-1.8.0.tgz",
+      "integrity": "sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A=="
+    },
+    "node_modules/@peculiar/asn1-cms": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-cms/-/asn1-cms-2.11.1.tgz",
+      "integrity": "sha512-Bk+oatE62dW0Tzzpfk6vdQxfGGEfvuGdWgmijnKjcv7HqZCJISs85z4zw2uDArrk+R1Oel1wts/BBl7HHrtAcA=="
+    },
+    "node_modules/@peculiar/asn1-csr": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-csr/-/asn1-csr-2.11.1.tgz",
+      "integrity": "sha512-KVfbXaKng8886/tOPG55t5K1XkTkGbR4amjIJzytXWobFU5nZgw/sKnSpa1hxP17nUSsrOF/7Mt9WUYeyLsi6Q=="
+    },
+    "node_modules/@peculiar/asn1-ecc": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-ecc/-/asn1-ecc-2.11.1.tgz",
+      "integrity": "sha512-7MSNji77fQa/oN3WAfwagMy8EoJFg50sW4hZ1dtr0zU1BSugit0I2DGpIdPhvkNplopQhz5bogxpn1077eaamA=="
+    },
+    "node_modules/@peculiar/asn1-pfx": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-pfx/-/asn1-pfx-2.11.1.tgz",
+      "integrity": "sha512-2SN2z8qkc2hk/GgTYA8RN54wtsCDZShg9gI2Mq1vLhdj1adcv5fhTbiEmExZUaAMqlizxiEpULQDfHM5iYtn1g=="
+    },
+    "node_modules/@peculiar/asn1-pkcs8": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-pkcs8/-/asn1-pkcs8-2.11.1.tgz",
+      "integrity": "sha512-HqsSrnpQghRp9SM9QSmR6fa4z/BNktnKq7928+oq4qF0VAnuHZ4cyePKvcxh9fP4taBCP/WHNItlVNsYaQm2qw=="
+    },
+    "node_modules/@peculiar/asn1-pkcs9": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-pkcs9/-/asn1-pkcs9-2.11.1.tgz",
+      "integrity": "sha512-OHFkTg8D2zYafILqFE4KPbqX8srpvd3diGDc2h2cduumawc765mOHGcuFMGvLWlL2bbCMWMmMSCtlXptsOuiPA=="
+    },
+    "node_modules/@peculiar/asn1-rsa": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-rsa/-/asn1-rsa-2.11.1.tgz",
+      "integrity": "sha512-6KwKGjulF489CpidZqkogNgLj6oGzgC4BL2FClM8PuJQ4t5NqT4q4a6A4vrSxBIBhMnL8hGYkLOpbVw0Vq38Tw=="
+    },
+    "node_modules/@peculiar/asn1-schema": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-schema/-/asn1-schema-2.11.1.tgz",
+      "integrity": "sha512-jaU9OaCcbZUdyXx9hMETZB9xoNmxTGjOGFqd3cOwKFkpKnyKd9WxF3uqj4PvX4cyOMP9bSdHg5YyML2qtx/d/g=="
+    },
+    "node_modules/@peculiar/asn1-x509": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-x509/-/asn1-x509-2.11.1.tgz",
+      "integrity": "sha512-SXU4/X6B3FquqQAN6ARI0bFDUV7+L1WlvPEPMKzEMkstd2D7UyM0r93fv241+OjdhqAKYGx5MvV3gzZMAp0APA=="
+    },
+    "node_modules/@peculiar/asn1-x509-attr": {
+      "version": "2.11.1",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/asn1-x509-attr/-/asn1-x509-attr-2.11.1.tgz",
+      "integrity": "sha512-n7RKFrbTzt8pGBlZ90kmKEn1qsLTTyw7lrvHMK0xsA42kQugPk/GXYpNbEcl7DkkdVsU/one5UX7KQPfxLj8vQ=="
+    },
+    "node_modules/@peculiar/utils": {
+      "version": "2.0.3",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/utils/-/utils-2.0.3.tgz",
+      "integrity": "sha512-+oL3HPFRIZ1St2K50lWCXiioIgSoxzz7R1J3uF6neO2yl1sgmpgY6XXJH4BdpoDkMWznQTeYF6oWNDZLCdQ4eQ=="
+    },
+    "node_modules/@peculiar/x509": {
+      "version": "1.14.3",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/@peculiar/x509/-/x509-1.14.3.tgz",
+      "integrity": "sha512-C2Xj8FZ0uHWeCXXqX5B4/gVFQmtSkiuOolzAgutjTfseNOHT3pUjljDZsTSxXFGgio54bCzVFqmEOUrIVk8RDA=="
+    },
+    "node_modules/asn1js": {
+      "version": "3.1.0",
+      "license": "BSD-3-Clause",
+      "source": "https://registry.npmjs.org/asn1js/-/asn1js-3.1.0.tgz",
+      "integrity": "sha512-HWYi1THkOqguCiO+vwj09ZkQFD2kKEsejYHAYCtX0D80WVdoDnvRc9IukXX/jeb0T9NRWJnRtqwdbHltnFjwXA=="
+    },
+    "node_modules/bytestreamjs": {
+      "version": "2.0.1",
+      "license": "BSD-3-Clause",
+      "source": "https://registry.npmjs.org/bytestreamjs/-/bytestreamjs-2.0.1.tgz",
+      "integrity": "sha512-U1Z/ob71V/bXfVABvNr/Kumf5VyeQRBEm6Txb0PQ6S7V5GpBM3w4Cbqz/xPDicR5tN0uvDifng8C+5qECeGwyQ=="
+    },
+    "node_modules/detect-libc": {
+      "version": "2.1.2",
+      "license": "Apache-2.0",
+      "source": "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz",
+      "integrity": "sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ=="
+    },
+    "node_modules/pkijs": {
+      "version": "3.4.3",
+      "license": "BSD-3-Clause",
+      "source": "https://registry.npmjs.org/pkijs/-/pkijs-3.4.3.tgz",
+      "integrity": "sha512-V9kOzaItwDgqlryhXysQsAXUEKi5O7kqWUaP3dXI7MLvkPqWWMb4wVb1QAtmEDCKI+XIAINsZoNKMFF7sZb1eg=="
+    },
+    "node_modules/pvtsutils": {
+      "version": "1.3.6",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/pvtsutils/-/pvtsutils-1.3.6.tgz",
+      "integrity": "sha512-PLgQXQ6H2FWCaeRak8vvk1GW462lMxB5s3Jm673N82zI4vqtVUPuZdffdZbPDFRoU8kAhItWFtPCWiPpp4/EDg=="
+    },
+    "node_modules/pvutils": {
+      "version": "1.2.0",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/pvutils/-/pvutils-1.2.0.tgz",
+      "integrity": "sha512-BbubeCEyTuQjVMakvJQ/Sxbc93F2pwmbsxONT/ZRrwU7Ua38d8unYTwXpTVLAKJ4BDuH9IGztCjQcd/N/39Dvg=="
+    },
+    "node_modules/reflect-metadata": {
+      "version": "0.2.2",
+      "license": "Apache-2.0",
+      "source": "https://registry.npmjs.org/reflect-metadata/-/reflect-metadata-0.2.2.tgz",
+      "integrity": "sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q=="
+    },
+    "node_modules/selfsigned": {
+      "version": "5.5.0",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/selfsigned/-/selfsigned-5.5.0.tgz",
+      "integrity": "sha512-ftnu3TW4+3eBfLRFnDEkzGxSF/10BJBkaLJuBHZX0kiPS7bRdlpZGu6YGt4KngMkdTwJE6MbjavFpqHvqVt+Ew=="
+    },
+    "node_modules/semver": {
+      "version": "7.8.6",
+      "license": "ISC",
+      "source": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
+      "integrity": "sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw=="
+    },
+    "node_modules/sharp": {
+      "version": "0.35.6",
+      "license": "Apache-2.0",
+      "source": "https://registry.npmjs.org/sharp/-/sharp-0.35.6.tgz",
+      "integrity": "sha512-6MTx2/BiKtKIqmYG49Rovjaw9pSk/CM8w4Dy6gMCPFKw+ZpK/icwIJQnEGlkIzCR+HS4arUBzxNM6sE9CgNyeA=="
+    },
+    "node_modules/tslib": {
+      "version": "2.9.1",
+      "license": "0BSD",
+      "source": "https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz",
+      "integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA=="
+    },
+    "node_modules/tsyringe": {
+      "version": "4.10.0",
+      "license": "MIT",
+      "source": "https://registry.npmjs.org/tsyringe/-/tsyringe-4.10.0.tgz",
+      "integrity": "sha512-axr3IdNuVIxnaK5XGEUFTu3YmAQ6lllgrvqfEoR16g/HGnYY/6We4oWENtAnzK6/LpJ2ur9PAb80RBt7/U4ugw=="
+    },
+    "node_modules/tsyringe/node_modules/tslib": {
+      "version": "1.14.1",
+      "license": "0BSD",
+      "source": "https://registry.npmjs.org/tslib/-/tslib-1.14.1.tgz",
+      "integrity": "sha512-Xni35NKzjgMrwevysHTCArtLDpPvye8zV/0E4EyYn43P7/7qvQwPh9BGkHewbMulVntbigmcT7rdX3BNo9wRJg=="
+    }
+  },
+  "imageSandbox": {
+    "strategy": "Windows AppContainer + Job Object",
+    "brokerSha256": "f52ac81775d551178c76957290c741eae43dd303a1fb6602a074eb5beef977fe",
+    "nodeSha256": "14c768f33959dd5678c37be4d8c31784f6821dedd3b7fe49831858d6d1345623"
+  },
+  "media": {
+    "version": "n9.1-7-gb19b76de55-20261130",
+    "license": "LGPL-3.0-or-later",
+    "archiveSha256": "6a8af335105d39a89a4314b03d913e5e2d37a54301ba3c88e9d4a02b04fdced7",
+    "hashes": {
+      "avcodec-63.dll": "5d63eaf7bf12296f446f312941913a77ca8b8d70e306a2fdeeddac1a44d9c901",
+      "avdevice-63.dll": "4fe17f51949dbde9fc08e3d8c695e0fa3429c260241e3aae51a16d2295ac4390",
+      "avfilter-12.dll": "28b43e91112e5b1ecbb158cdcefa680b29f349686dad907ff1b94ee8b870d854",
+      "avformat-63.dll": "f77d4dd6336ff681dc06dc59fb2614ab509b74ad7868fccd7d29f04c1fbd28c9",
+      "avutil-61.dll": "fba5a5e5ece08519a1b6709e91684752a42d360fcca48c0d32b232a65c7d6622",
+      "ffmpeg.exe": "dad2a1d12c583d300302b7ae800b18c862272023e1e8e1530df9e9ed02191a44",
+      "ffprobe.exe": "5197b2ea04338057856e05115f3a2a4f50d598bc860beb488baef559bc4f224e",
+      "swresample-7.dll": "58e17294bf566bb83948688b8209432c0a6f1c6a79d11cf51c11f7b648872159",
+      "swscale-10.dll": "061ea3bb6bdcb01349e38f4040a9539585102bc629d76f480bf4989e8658fa27"
+    }
+  }
+}

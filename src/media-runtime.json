@@ -1,0 +1,27 @@
+{
+  "version": "n9.1-7-gb19b76de55-20261130",
+  "developmentRoot": ".toolchain/ffmpeg-9-lgpl/ffmpeg-n9.1-7-gb19b76de55-win64-lgpl-shared-9.1",
+  "archiveSha256": "6a8af335105d39a89a4314b03d913e5e2d37a54301ba3c88e9d4a02b04fdced7",
+  "source": "https://github.com/FFmpeg/FFmpeg/tree/b19b76de5528db185d0887a931957afbb16d3194",
+  "build": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/tag/autobuild-2026-11-30-12-45",
+  "license": "LGPL-3.0-or-later",
+  "hashes": {
+    "avcodec-63.dll": "5d63eaf7bf12296f446f312941913a77ca8b8d70e306a2fdeeddac1a44d9c901",
+    "avdevice-63.dll": "4fe17f51949dbde9fc08e3d8c695e0fa3429c260241e3aae51a16d2295ac4390",
+    "avfilter-12.dll": "28b43e91112e5b1ecbb158cdcefa680b29f349686dad907ff1b94ee8b870d854",
+    "avformat-63.dll": "f77d4dd6336ff681dc06dc59fb2614ab509b74ad7868fccd7d29f04c1fbd28c9",
+    "avutil-61.dll": "fba5a5e5ece08519a1b6709e91684752a42d360fcca48c0d32b232a65c7d6622",
+    "ffmpeg.exe": "dad2a1d12c583d300302b7ae800b18c862272023e1e8e1530df9e9ed02191a44",
+    "ffprobe.exe": "5197b2ea04338057856e05115f3a2a4f50d598bc860beb488baef559bc4f224e",
+    "swresample-7.dll": "58e17294bf566bb83948688b8209432c0a6f1c6a79d11cf51c11f7b648872159",
+    "swscale-10.dll": "061ea3bb6bdcb01349e38f4040a9539585102bc629d76f480bf4989e8658fa27"
+  },
+  "archiveUrl": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-11-30-12-45/ffmpeg-n9.1-7-gb19b76de55-win64-lgpl-shared-9.1.zip",
+  "sources": {
+    "FFmpeg-build-recipes-c749f2e.zip": "022b306315be58186b80424d3b3cc17a643e3d8c78e90998f70f1e1c2d381089",
+    "FFmpeg-LICENSE.txt": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768",
+    "FFmpeg-NOTICE.txt": "23b3767a8f6a6290211bdc3e912b25d3f5fef85f83c50fe7fe6a3b83a2a31d78",
+    "FFmpeg-source-b19b76de55.tar.gz": "aab7b57247ee1720666494eb857fe779e43ff41284c897ac08f9b64de5b0b3e5",
+    "GPLv3.txt": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+  }
+}

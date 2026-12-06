@@ -1,0 +1,22 @@
+# Local execution lock and temporary files. 本機執行鎖定與暫存檔
+.core.lock
+*.transaction-backup
+*.zip
+
+# Large runtimes and third-party dependencies (provided as portable ZIPs via GitHub Releases). 大型執行期與第三方相依（改由 GitHub Releases 的可攜式 ZIP 提供）
+runtime/
+node_modules/
+licenses/FFmpeg-source-*.tar.gz
+licenses/FFmpeg-build-recipes-*.zip
+release-files.json
+
+# Runtime-generated user data (retaining only default templates and sample images). 執行期產生的使用者資料（只保留預設範本與範例圖）
+UserData/Backups/*
+UserData/Cards/*
+UserData/CharacterImages/*
+UserData/GMCache/*
+UserData/Maps/*
+UserData/Music/*
+UserData/Saves/*
+UserData/Settings/*
+UserData/StatusIcons/*

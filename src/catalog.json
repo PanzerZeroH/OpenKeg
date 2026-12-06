@@ -1,0 +1,2606 @@
+{
+  "fog.create": {
+    "zh-TW": "建立迷霧",
+    "en": "Create fog"
+  },
+  "fog.remove": {
+    "zh-TW": "移除迷霧",
+    "en": "Remove fog"
+  },
+  "fog.locked": {
+    "zh-TW": "迷霧框選：{floor} 樓（已鎖定）",
+    "en": "Fog selection: floor {floor} (locked)"
+  },
+  "fog.retry": {
+    "zh-TW": "重試確認迷霧結果",
+    "en": "Retry fog confirmation"
+  },
+  "error.TEMPLATE_CHANGED": {
+    "zh-TW": "原檔已在外部變更。請重新載入或另存為新規格。",
+    "en": "The original changed externally. Reload or save as a new template."
+  },
+  "template.library": {
+    "zh-TW": "本機角卡規格",
+    "en": "Local card templates"
+  },
+  "template.title": {
+    "zh-TW": "編輯角卡規格",
+    "en": "Edit card template"
+  },
+  "template.open": {
+    "zh-TW": "開啟",
+    "en": "Open"
+  },
+  "template.new": {
+    "zh-TW": "新建規格",
+    "en": "New template"
+  },
+  "template.refresh": {
+    "zh-TW": "重新掃描",
+    "en": "Refresh list"
+  },
+  "template.home": {
+    "zh-TW": "返回首頁",
+    "en": "Back to home"
+  },
+  "template.empty": {
+    "zh-TW": "尚無本機規格。可以新建，或匯入 JSON。",
+    "en": "No local templates. Create one or import JSON."
+  },
+  "template.import": {
+    "zh-TW": "匯入 JSON",
+    "en": "Import JSON"
+  },
+  "template.localOnly": {
+    "zh-TW": "修改規格不會更新既有角卡。",
+    "en": "Template edits do not update existing cards."
+  },
+  "template.save": {
+    "zh-TW": "儲存",
+    "en": "Save"
+  },
+  "template.saveAs": {
+    "zh-TW": "另存為新規格",
+    "en": "Save as new template"
+  },
+  "template.validate": {
+    "zh-TW": "驗證規格",
+    "en": "Validate template"
+  },
+  "template.preview": {
+    "zh-TW": "預覽",
+    "en": "Preview"
+  },
+  "template.structure": {
+    "zh-TW": "返回結構編輯",
+    "en": "Back to structure"
+  },
+  "template.leave": {
+    "zh-TW": "離開編輯器",
+    "en": "Leave editor"
+  },
+  "template.name": {
+    "zh-TW": "規格名稱",
+    "en": "Template name"
+  },
+  "template.unsaved": {
+    "zh-TW": "尚未儲存",
+    "en": "Unsaved changes"
+  },
+  "template.clean": {
+    "zh-TW": "已儲存",
+    "en": "Saved"
+  },
+  "template.valid": {
+    "zh-TW": "規格驗證通過。",
+    "en": "Template validation passed."
+  },
+  "template.saved": {
+    "zh-TW": "規格已儲存。",
+    "en": "Template saved."
+  },
+  "template.unsavedTitle": {
+    "zh-TW": "放棄未儲存的修改？",
+    "en": "Discard unsaved changes?"
+  },
+  "template.unsavedBody": {
+    "zh-TW": "放棄未儲存草稿？已存檔案保留。",
+    "en": "Discard the unsaved draft? Saved files are kept."
+  },
+  "template.overwriteTitle": {
+    "zh-TW": "覆寫本機規格？",
+    "en": "Overwrite local template?"
+  },
+  "template.overwriteBody": {
+    "zh-TW": "覆寫本機規格？既有角卡不變。",
+    "en": "Overwrite the local template? Existing cards stay unchanged."
+  },
+  "template.filename": {
+    "zh-TW": "JSON 檔名",
+    "en": "JSON filename"
+  },
+  "template.size": {
+    "zh-TW": "檔案大小 {bytes} bytes，超過上限 {maximum} bytes。",
+    "en": "File size {bytes} bytes exceeds the {maximum} byte limit."
+  },
+  "template.changed": {
+    "zh-TW": "原檔已變更或移除；請重新載入或另存。",
+    "en": "Original changed or removed. Reload or Save As."
+  },
+  "template.reload": {
+    "zh-TW": "重新載入原檔",
+    "en": "Reload original"
+  },
+  "template.location": {
+    "zh-TW": "（Row {row}，Column {column}）",
+    "en": "(Row {row}, Column {column})"
+  },
+  "template.firstRow": {
+    "zh-TW": "+ 新增第一個 Row",
+    "en": "+ Add first row"
+  },
+  "template.addRow": {
+    "zh-TW": "+ 在底部新增 Row",
+    "en": "+ Add row at bottom"
+  },
+  "template.addColumn": {
+    "zh-TW": "+ 欄",
+    "en": "+ Column"
+  },
+  "template.removeColumn": {
+    "zh-TW": "− 刪除此欄",
+    "en": "− Remove column"
+  },
+  "template.row": {
+    "zh-TW": "↕ Row {row}",
+    "en": "↕ Row {row}"
+  },
+  "template.drag": {
+    "zh-TW": "拖曳排序；鍵盤 Alt＋↑／↓",
+    "en": "Drag to reorder; keyboard Alt+Up/Down"
+  },
+  "template.fieldTitle": {
+    "zh-TW": "欄位標題",
+    "en": "Field title"
+  },
+  "template.type": {
+    "zh-TW": "內容類型",
+    "en": "Content type"
+  },
+  "template.special": {
+    "zh-TW": "特殊用途",
+    "en": "Special purpose"
+  },
+  "template.formula": {
+    "zh-TW": "計算公式",
+    "en": "Numeric formula"
+  },
+  "template.checkedFormula": {
+    "zh-TW": "勾選時公式",
+    "en": "Formula when checked"
+  },
+  "template.uncheckedFormula": {
+    "zh-TW": "未勾選時公式",
+    "en": "Formula when unchecked"
+  },
+  "template.checkboxCount": {
+    "zh-TW": "勾選格數",
+    "en": "Number of checkboxes"
+  },
+  "card.checkboxPosition": {
+    "zh-TW": "{title}，第 {index} 格",
+    "en": "{title}, checkbox {index}"
+  },
+  "template.rollFormula": {
+    "zh-TW": "擲骰公式",
+    "en": "Roll formula"
+  },
+  "template.references": {
+    "zh-TW": "可引用欄位",
+    "en": "Available field references"
+  },
+  "template.insertReference": {
+    "zh-TW": "選擇並插入欄位引用",
+    "en": "Select and insert field reference"
+  },
+  "template.height": {
+    "zh-TW": "段落高度（Row）",
+    "en": "Paragraph height (rows)"
+  },
+  "template.deleteTitle": {
+    "zh-TW": "刪除欄位？",
+    "en": "Delete column?"
+  },
+  "template.deleteBody": {
+    "zh-TW": "刪除此欄？\n相依公式可能失效。\n最後一欄刪除時，整個 Row 一併刪除。",
+    "en": "Delete this column?\nDependent formulas may break.\nDeleting the last column also deletes its row."
+  },
+  "template.previewRoll": {
+    "zh-TW": "預覽快速擲骰公式",
+    "en": "Preview quick roll formula"
+  },
+  "template.rollResult": {
+    "zh-TW": "骰子：{dice}；修正：{constant}（未擲骰）",
+    "en": "Dice: {dice}; modifier: {constant} (no roll performed)"
+  },
+  "template.type.none": {
+    "zh-TW": "無內容",
+    "en": "None"
+  },
+  "template.type.formula": {
+    "zh-TW": "自動公式數",
+    "en": "Calculated number"
+  },
+  "template.type.conditionalFormula": {
+    "zh-TW": "條件公式數",
+    "en": "Conditional calculated number"
+  },
+  "template.type.boolean": {
+    "zh-TW": "勾選欄",
+    "en": "Checkbox column"
+  },
+  "template.type.number": {
+    "zh-TW": "純數字",
+    "en": "Number"
+  },
+  "template.type.string": {
+    "zh-TW": "字串",
+    "en": "Text"
+  },
+  "template.type.paragraph": {
+    "zh-TW": "文字段落",
+    "en": "Paragraph"
+  },
+  "template.special.none": {
+    "zh-TW": "無特殊用途",
+    "en": "None"
+  },
+  "template.special.hp": {
+    "zh-TW": "目前生命值",
+    "en": "Current HP"
+  },
+  "template.special.maxHp": {
+    "zh-TW": "最大生命值",
+    "en": "Maximum HP"
+  },
+  "template.special.tempHp": {
+    "zh-TW": "臨時生命值",
+    "en": "Temporary HP"
+  },
+  "template.special.ac": {
+    "zh-TW": "AC",
+    "en": "AC"
+  },
+  "template.special.quickRoll": {
+    "zh-TW": "快速擲骰",
+    "en": "Quick roll"
+  },
+  "resource.retry": {
+    "zh-TW": "重試圖片",
+    "en": "Retry images"
+  },
+  "editor.previewLimit": {
+    "zh-TW": "預覽圖片額度不足；請減少地圖或圖片尺寸。",
+    "en": "Preview image budget exceeded. Use fewer maps or smaller images."
+  },
+  "editor.scanning": {
+    "zh-TW": "正在掃描並驗證地圖素材…",
+    "en": "Scanning and validating map materials…"
+  },
+  "editor.rescan": {
+    "zh-TW": "重新掃描地圖素材",
+    "en": "Rescan map images"
+  },
+  "editor.scanBlocked": {
+    "zh-TW": "Windows 無法啟動圖片隔離處理。目前可查看草稿。重新掃描成功後才能編輯及套用。",
+    "en": "Windows could not start image isolation. You can view the draft. Rescan successfully to edit or apply changes."
+  },
+  "editor.scanLocation": {
+    "zh-TW": "請確認程式已完整解壓到可寫的本機 NTFS 資料夾，且路徑未經過連結或接合點。",
+    "en": "Check that the complete package was extracted to a writable local NTFS folder with no linked folders or junctions in its path."
+  },
+  "editor.scanInstall": {
+    "zh-TW": "請核對完整發行包及其圖片解碼元件。若完整性相符，請檢查 Windows 是否允許執行該元件。",
+    "en": "Verify the release package and its image decoder. If both are intact, check whether Windows allows the decoder to run."
+  },
+  "editor.scanWindows": {
+    "zh-TW": "請確認目前 Windows 帳號及系統原則允許使用 AppContainer 圖片解碼。",
+    "en": "Check that your Windows account and system policy permit AppContainer image decoding."
+  },
+  "editor.scanDiagnostic": {
+    "zh-TW": "隔離階段 {stage}，Windows 代碼 {code}",
+    "en": "Isolation stage {stage}, Windows code {code}"
+  },
+  "editor.keepDraft": {
+    "zh-TW": "保留草稿並關閉",
+    "en": "Keep draft and close"
+  },
+  "editor.cancelWork": {
+    "zh-TW": "取消匯入",
+    "en": "Cancel import"
+  },
+  "editor.open": {
+    "zh-TW": "開啟 2D 地圖編輯器",
+    "en": "Open 2D map editor"
+  },
+  "editor.title": {
+    "zh-TW": "2D 地圖編輯器",
+    "en": "2D map editor"
+  },
+  "editor.heading": {
+    "zh-TW": "{name} · 2D 地圖編輯 {dirty}",
+    "en": "{name} · 2D map editor {dirty}"
+  },
+  "editor.floor": {
+    "zh-TW": "編輯樓層 {floor} · 200 × 200 格",
+    "en": "Editing floor {floor} · 200 × 200 grids"
+  },
+  "editor.close": {
+    "zh-TW": "關閉編輯視窗",
+    "en": "Close editor window"
+  },
+  "editor.zoomIn": {
+    "zh-TW": "放大 ＋",
+    "en": "Zoom in ＋"
+  },
+  "editor.zoomOut": {
+    "zh-TW": "縮小 −",
+    "en": "Zoom out −"
+  },
+  "editor.coordinates": {
+    "zh-TW": "座標顯示",
+    "en": "Show coordinates"
+  },
+  "editor.assets": {
+    "zh-TW": "地圖素材",
+    "en": "Map material"
+  },
+  "editor.width": {
+    "zh-TW": "寬度（格）",
+    "en": "Width (grids)"
+  },
+  "editor.height": {
+    "zh-TW": "高度（格）",
+    "en": "Height (grids)"
+  },
+  "editor.add": {
+    "zh-TW": "加入地圖",
+    "en": "Add map"
+  },
+  "editor.import": {
+    "zh-TW": "選檔匯入",
+    "en": "Import selected file"
+  },
+  "editor.ratio": {
+    "zh-TW": "拉伸後：{width} × {height} 格，不裁切",
+    "en": "Stretched: {width} × {height} grids, no cropping"
+  },
+  "editor.rotate": {
+    "zh-TW": "向右旋轉 90°",
+    "en": "Rotate right 90°"
+  },
+  "editor.delete": {
+    "zh-TW": "刪除所選地圖",
+    "en": "Delete selected map"
+  },
+  "editor.undo": {
+    "zh-TW": "復原",
+    "en": "Undo"
+  },
+  "editor.undoCount": {
+    "zh-TW": "復原（{count}／25）",
+    "en": "Undo ({count}/25)"
+  },
+  "editor.apply": {
+    "zh-TW": "套用變更",
+    "en": "Apply changes"
+  },
+  "editor.discard": {
+    "zh-TW": "放棄變更",
+    "en": "Discard changes"
+  },
+  "editor.cancelClose": {
+    "zh-TW": "取消關閉",
+    "en": "Cancel closing"
+  },
+  "editor.unsaved": {
+    "zh-TW": "地圖尚未套用。\n套用變更，或放棄此次草稿？放棄後仍可復原。",
+    "en": "Map changes are not applied.\nApply or discard this draft? Discarding can be undone."
+  },
+  "editor.deleteConfirm": {
+    "zh-TW": "刪除「{scene}」{floor} 樓的「{name}」配置？原圖保留。",
+    "en": "Delete “{name}” on floor {floor} of “{scene}”? Source image is kept."
+  },
+  "editor.help": {
+    "zh-TW": "拖曳移動；控制點拉伸；滾輪縮放。\n{floorUp}／{floorDown} 切換編輯樓層。",
+    "en": "Drag to move; use handles to resize; scroll to zoom.\n{floorUp} / {floorDown} change the editing floor."
+  },
+  "editor.cell": {
+    "zh-TW": "GridX {x} · GridY {y} · {floor} 樓",
+    "en": "GridX {x} · GridY {y} · Floor {floor}"
+  },
+  "editor.selected": {
+    "zh-TW": "{name} · {floor} 樓 · ({x}, {y}) · {width} × {height} 格 · {rotation}°",
+    "en": "{name} · Floor {floor} · ({x}, {y}) · {width} × {height} grids · {rotation}°"
+  },
+  "editor.invalid": {
+    "zh-TW": "地圖重疊、超界或尺寸小於 1 格，已恢復原值。",
+    "en": "The map overlaps, exceeds the boundary or is smaller than one grid. Original values restored."
+  },
+  "error.MAP_FULL": {
+    "zh-TW": "此樓層已無可容納此地圖的空間。",
+    "en": "No space on this floor can contain this map."
+  },
+  "error.MAP_DEPENDENCY": {
+    "zh-TW": "套用會使既有棋子或物件離開原所屬地圖；請調整地圖或先處理關聯實體。",
+    "en": "Applying would leave existing tokens or objects outside their original map. Adjust the map or its associated entities first."
+  },
+  "viewport.topHeight": {
+    "zh-TW": "僅顯示此高度以下地圖",
+    "en": "Maps at or below this height"
+  },
+  "viewport.focus": {
+    "zh-TW": "聚焦高度：{height} 格 · 聚焦樓層：{floor} 樓",
+    "en": "Focus height: {height} grids · Floor: {floor}"
+  },
+  "viewport.floor": {
+    "zh-TW": "{floor} 樓",
+    "en": "Floor {floor}"
+  },
+  "viewport.floorMode": {
+    "zh-TW": "{floor} 樓本機顯示",
+    "en": "Local display of floor {floor}"
+  },
+  "viewport.rise": {
+    "zh-TW": "▲ 上升 R（按住）",
+    "en": "▲ Rise R (hold)"
+  },
+  "viewport.fall": {
+    "zh-TW": "▼ 下降 F（按住）",
+    "en": "▼ Lower F (hold)"
+  },
+  "viewport.up": {
+    "zh-TW": "上一層 PageUp",
+    "en": "Floor up PageUp"
+  },
+  "viewport.down": {
+    "zh-TW": "下一層 PageDown",
+    "en": "Floor down PageDown"
+  },
+  "viewport.normal": {
+    "zh-TW": "正常",
+    "en": "Normal"
+  },
+  "viewport.translucent": {
+    "zh-TW": "半透明（穿透選取）",
+    "en": "Translucent (click through)"
+  },
+  "viewport.spacing": {
+    "zh-TW": "全房樓層間距（1～50 格）",
+    "en": "Room floor spacing (1–50 grids)"
+  },
+  "viewport.help": {
+    "zh-TW": "點擊場景後操作：WASD／中鍵平移，QE／右鍵旋轉，CV／滾輪縮放，RF 持續升降。輸入文字或失焦時停止。",
+    "en": "Focus the scene: WASD/middle drag to pan, QE/right drag to rotate, CV/wheel to zoom, RF to change height. Text entry or loss of focus stops movement."
+  },
+  "viewport.cell": {
+    "zh-TW": "GridX {x} · GridY {y} · {floor} 樓",
+    "en": "GridX {x} · GridY {y} · Floor {floor}"
+  },
+  "viewport.mapDetails": {
+    "zh-TW": "{name}｜左上 ({x}, {y})｜{width} × {height} 格｜旋轉 {rotation}°｜{floor} 樓",
+    "en": "{name} | Origin ({x}, {y}) | {width} × {height} grids | Rotation {rotation}° | Floor {floor}"
+  },
+  "viewport.publishMap": {
+    "zh-TW": "公開選取地圖",
+    "en": "Publish selected map"
+  },
+  "viewport.hideMap": {
+    "zh-TW": "隱藏選取地圖",
+    "en": "Hide selected map"
+  },
+  "viewport.webgl": {
+    "zh-TW": "3D 顯示中斷；聊天與擲骰仍可使用。",
+    "en": "3D is unavailable. Chat and dice still work."
+  },
+  "viewport.retry": {
+    "zh-TW": "重新建立 3D 場景",
+    "en": "Retry 3D scene"
+  },
+  "viewport.loadingImage": {
+    "zh-TW": "正在讀取圖片",
+    "en": "Loading image"
+  },
+  "viewport.resourcesUnavailable": {
+    "zh-TW": "目前無法取得此場景圖片",
+    "en": "Scene image is currently unavailable"
+  },
+  "dice.add": {
+    "zh-TW": "加入 D{sides}",
+    "en": "Add D{sides}"
+  },
+  "dice.subtract": {
+    "zh-TW": "減少 D{sides}",
+    "en": "Remove D{sides}"
+  },
+  "dice.clearTypeButton": {
+    "zh-TW": "-All",
+    "en": "-All"
+  },
+  "dice.clearType": {
+    "zh-TW": "清空 D{sides}（-All）",
+    "en": "Clear all D{sides} (-All)"
+  },
+  "dice.constant": {
+    "zh-TW": "常數（整數）",
+    "en": "Constant (integer)"
+  },
+  "dice.clear": {
+    "zh-TW": "清空選擇",
+    "en": "Clear selection"
+  },
+  "dice.throw": {
+    "zh-TW": "投擲",
+    "en": "Roll"
+  },
+  "dice.count": {
+    "zh-TW": "已選 {count}／{maximum} 顆",
+    "en": "Selected {count} / {maximum} dice"
+  },
+  "dice.public": {
+    "zh-TW": "公開擲骰：全房可見",
+    "en": "Public roll: visible to the room"
+  },
+  "dice.secret": {
+    "zh-TW": "暗骰：僅 GM 可見",
+    "en": "Secret roll: GM only"
+  },
+  "dice.empty": {
+    "zh-TW": "尚無擲骰；僅保留本房間最近 {maximum} 筆。",
+    "en": "No rolls yet. This room retains its latest {maximum} results."
+  },
+  "dice.sending": {
+    "zh-TW": "等待權威結果…",
+    "en": "Waiting for authoritative result…"
+  },
+  "dice.sent": {
+    "zh-TW": "投擲完成，結果已加入下方骰錄。",
+    "en": "Roll complete. The result is in the log below."
+  },
+  "dice.retry": {
+    "zh-TW": "重試確認結果",
+    "en": "Retry to confirm result"
+  },
+  "dice.uncertain": {
+    "zh-TW": "結果未確認，請查詢原投擲。",
+    "en": "Unconfirmed. Check the original roll."
+  },
+  "dice.resultLocation": {
+    "zh-TW": "結果顯示於下方獨立擲骰紀錄。",
+    "en": "Results appear in the separate roll log below."
+  },
+  "room.pl": {
+    "zh-TW": "PL 玩家",
+    "en": "PL player"
+  },
+  "room.online": {
+    "zh-TW": "在線",
+    "en": "Online"
+  },
+  "room.identity": {
+    "zh-TW": "連線身分",
+    "en": "Connection identity"
+  },
+  "room.reset": {
+    "zh-TW": "GM 已重置世界；舊世界內容與暫態資料已清除。",
+    "en": "The GM reset the world. Previous world content and temporary state were cleared."
+  },
+  "room.syncing": {
+    "zh-TW": "正在同步房間資料，完成後即可繼續操作。",
+    "en": "Synchronizing room state. Controls will resume when synchronization completes."
+  },
+  "room.downloads": {
+    "zh-TW": "允許 PL 下載素材",
+    "en": "Allow PL asset downloads"
+  },
+  "room.settingSaved": {
+    "zh-TW": "房間設定已套用並同步。",
+    "en": "Room setting applied and synchronized."
+  },
+  "error.NO_LAN": {
+    "zh-TW": "找不到可用的網路位址。請連上區域網路或可直接連入的 IPv6 網路後重試。",
+    "en": "No usable network address was found. Connect to a LAN or a directly reachable IPv6 network and retry."
+  },
+  "room.password": {
+    "zh-TW": "房間密碼",
+    "en": "Room password"
+  },
+  "room.code": {
+    "zh-TW": "連線碼",
+    "en": "Connection code"
+  },
+  "room.name": {
+    "zh-TW": "顯示名稱（選填）",
+    "en": "Display name (optional)"
+  },
+  "room.nameHelp": {
+    "zh-TW": "選填，最多 40 字。",
+    "en": "Optional; up to 40 characters."
+  },
+  "room.show": {
+    "zh-TW": "顯示密碼",
+    "en": "Show password"
+  },
+  "room.hide": {
+    "zh-TW": "隱藏密碼",
+    "en": "Hide password"
+  },
+  "room.generate": {
+    "zh-TW": "產生安全密碼",
+    "en": "Generate secure password"
+  },
+  "room.passwordHelp": {
+    "zh-TW": "必填英數符號，不含空白；開房後無法更換。",
+    "en": "Required: English letters, digits or symbols; no spaces. Cannot change after hosting."
+  },
+  "room.creating": {
+    "zh-TW": "正在產生房間憑證並建立區網服務…",
+    "en": "Creating room credentials and LAN listener…"
+  },
+  "room.joining": {
+    "zh-TW": "正在驗證加密連線與同步房間…最多等待 30 秒，可隨時取消。",
+    "en": "Verifying encrypted connection and synchronizing… Up to 30 seconds; you can cancel."
+  },
+  "room.created": {
+    "zh-TW": "房間已建立；外網連線尚未驗證。",
+    "en": "Room created; internet access is unverified."
+  },
+  "room.copy": {
+    "zh-TW": "複製完整連線碼",
+    "en": "Copy full connection code"
+  },
+  "room.copied": {
+    "zh-TW": "已複製完整連線碼。",
+    "en": "Full connection code copied."
+  },
+  "room.copyManual": {
+    "zh-TW": "無法自動複製，請選取連線碼欄位後按 Ctrl+C。",
+    "en": "Clipboard access failed. Select the code field and press Ctrl+C."
+  },
+  "room.enter": {
+    "zh-TW": "進入房間",
+    "en": "Enter room"
+  },
+  "room.hostTrust": {
+    "zh-TW": "請只邀請你信任的人加入房間，並避免公開分享連線碼與密碼。",
+    "en": "Only invite people you trust to join the room, and avoid sharing the connection code and password publicly."
+  },
+  "room.joinTrust": {
+    "zh-TW": "請只加入你信任的 GM 所建立的房間，並確認連線碼來自對方。",
+    "en": "Only join rooms hosted by a GM you trust, and confirm that the connection code came from them."
+  },
+  "room.privacy": {
+    "zh-TW": "連線碼含網路位址，請勿與密碼公開分享。",
+    "en": "The code contains network addresses. Keep it and the password private."
+  },
+  "room.close": {
+    "zh-TW": "關閉房間",
+    "en": "Close room"
+  },
+  "room.leave": {
+    "zh-TW": "離開房間",
+    "en": "Leave room"
+  },
+  "room.leaveTitle": {
+    "zh-TW": "結束本次房間連線？",
+    "en": "End this room connection?"
+  },
+  "room.leaveBody": {
+    "zh-TW": "離開房間？重新加入將取得新身分。",
+    "en": "Leave the room? Rejoining creates a new identity."
+  },
+  "room.connected": {
+    "zh-TW": "房間已連線 · 加密驗證完成",
+    "en": "Room connected · Encryption verified"
+  },
+  "room.noScene": {
+    "zh-TW": "房間連線已就緒。場景功能將於後續章節接入。",
+    "en": "Room connection is ready. Scene features will be added in later chapters."
+  },
+  "room.gm": {
+    "zh-TW": "GM · 主持人",
+    "en": "GM · Host"
+  },
+  "error.PASSWORD_FORMAT": {
+    "zh-TW": "密碼必填，只能含英文字母、數字與符號，不可含空白。",
+    "en": "Enter a password using ASCII letters, digits or symbols, without whitespace."
+  },
+  "error.CODE_FORMAT": {
+    "zh-TW": "連線碼格式錯誤，請重新完整複製。",
+    "en": "Invalid connection code. Copy the entire code again."
+  },
+  "error.PIN": {
+    "zh-TW": "房間憑證與連線碼指紋不符，已停止連線。請向 GM 確認最新連線碼。",
+    "en": "The room certificate does not match the code. Connection stopped. Ask the GM for the current code."
+  },
+  "error.RESOLVE": {
+    "zh-TW": "無法解析連線資訊，請確認連線碼與網路名稱解析。",
+    "en": "Unable to resolve connection information. Check the code and network name resolution."
+  },
+  "error.UNREACHABLE": {
+    "zh-TW": "無法連到 GM，請確認房間與網路。",
+    "en": "Cannot reach the GM. Check the room and network."
+  },
+  "error.JOIN_TIMEOUT": {
+    "zh-TW": "加入房間逾時。請確認房間仍開啟、連線碼正確及網路可互通，再重試。",
+    "en": "Joining timed out. Check that the room is open, the code is current and the network is reachable, then retry."
+  },
+  "error.PASSWORD": {
+    "zh-TW": "房間密碼錯誤。請修正後重試。",
+    "en": "Incorrect room password. Correct it and retry."
+  },
+  "error.THROTTLED": {
+    "zh-TW": "同一來源短時間內密碼錯誤過多，請稍後重試。",
+    "en": "Too many wrong passwords from this source. Try again later."
+  },
+  "error.ROOM_FULL": {
+    "zh-TW": "房間已達八名 PL 上限。",
+    "en": "The room has reached its eight-player limit."
+  },
+  "error.ROOM_CLOSED": {
+    "zh-TW": "房間已關閉或連線碼已過期。請向 GM 取得新碼。",
+    "en": "The room is closed or the code has expired. Ask the GM for a new code."
+  },
+  "error.SYNC": {
+    "zh-TW": "初始房間狀態同步失敗，未完成加入。請重試。",
+    "en": "Initial room synchronization failed. You have not joined. Please retry."
+  },
+  "error.NETWORK": {
+    "zh-TW": "本機或網路連線發生錯誤，請檢查網路後重試。",
+    "en": "A local or network error occurred. Check the network and retry."
+  },
+  "error.DISCONNECTED": {
+    "zh-TW": "房間連線已結束。可返回加入畫面重新連線。",
+    "en": "The room connection ended. Return to Join to reconnect."
+  },
+  "app.title": {
+    "zh-TW": "OpenKeg",
+    "en": "OpenKeg"
+  },
+  "home.subtitle": {
+    "zh-TW": "P2P 線上 TRPG 跑團工具",
+    "en": "A peer-to-peer virtual tabletop for roleplaying games"
+  },
+  "menu.host": {
+    "zh-TW": "開啟房間當 GM",
+    "en": "Host a Room as GM"
+  },
+  "menu.join": {
+    "zh-TW": "加入房間當 PL",
+    "en": "Join a Room as Player"
+  },
+  "menu.editor": {
+    "zh-TW": "角卡規格編輯器",
+    "en": "Character Sheet Template Editor"
+  },
+  "status.ready": {
+    "zh-TW": "本機核心已就緒",
+    "en": "Local core is ready"
+  },
+  "status.connecting": {
+    "zh-TW": "正在連接本機核心…",
+    "en": "Connecting to the local core…"
+  },
+  "status.offline": {
+    "zh-TW": "核心連線已中斷。請由啟動器重新開啟。",
+    "en": "The local core is disconnected. Reopen from the launcher."
+  },
+  "status.unavailable": {
+    "zh-TW": "此功能尚未開放",
+    "en": "This feature is not available yet"
+  },
+  "status.noRoom": {
+    "zh-TW": "尚未加入房間",
+    "en": "No room is connected"
+  },
+  "status.empty": {
+    "zh-TW": "房間目前沒有可用圖示。",
+    "en": "No icons are available in this room."
+  },
+  "status.saved": {
+    "zh-TW": "個人設定已保存",
+    "en": "Personal settings saved"
+  },
+  "status.reloaded": {
+    "zh-TW": "語言總表已重新載入",
+    "en": "Language catalog reloaded"
+  },
+  "language.label": {
+    "zh-TW": "語言 (Language)",
+    "en": "Language"
+  },
+  "language.name": {
+    "zh-TW": "繁體中文",
+    "en": "English"
+  },
+  "language.reload": {
+    "zh-TW": "重新載入語言總表",
+    "en": "Reload language catalog"
+  },
+  "action.home": {
+    "zh-TW": "返回首頁",
+    "en": "Back to home"
+  },
+  "action.cancel": {
+    "zh-TW": "取消",
+    "en": "Cancel"
+  },
+  "action.confirm": {
+    "zh-TW": "確認",
+    "en": "Confirm"
+  },
+  "action.close": {
+    "zh-TW": "關閉",
+    "en": "Close"
+  },
+  "action.stop": {
+    "zh-TW": "結束本機服務",
+    "en": "Stop local service"
+  },
+  "dialog.stopTitle": {
+    "zh-TW": "結束本機服務？",
+    "en": "Stop the local service?"
+  },
+  "dialog.stopBody": {
+    "zh-TW": "此操作會關閉本機核心，操作介面將無法繼續使用。",
+    "en": "The local core will close and this interface will disconnect."
+  },
+  "shell.title": {
+    "zh-TW": "跑團工作區",
+    "en": "Adventure workspace"
+  },
+  "shell.scene": {
+    "zh-TW": "場景",
+    "en": "Scenes"
+  },
+  "shell.people": {
+    "zh-TW": "名單",
+    "en": "Participants"
+  },
+  "shell.cards": {
+    "zh-TW": "角卡",
+    "en": "Character sheets"
+  },
+  "shell.objects": {
+    "zh-TW": "物件",
+    "en": "Objects"
+  },
+  "shell.dice": {
+    "zh-TW": "擲骰",
+    "en": "Dice"
+  },
+  "shell.music": {
+    "zh-TW": "音樂",
+    "en": "Music"
+  },
+  "shell.saves": {
+    "zh-TW": "存檔",
+    "en": "Saves"
+  },
+  "shell.backups": {
+    "zh-TW": "備份",
+    "en": "Backups"
+  },
+  "shell.settings": {
+    "zh-TW": "設定",
+    "en": "Settings"
+  },
+  "shell.chat": {
+    "zh-TW": "全房聊天室",
+    "en": "Room chat"
+  },
+  "shell.rolls": {
+    "zh-TW": "擲骰紀錄",
+    "en": "Roll history"
+  },
+  "shell.notifications": {
+    "zh-TW": "提示與語言",
+    "en": "Notifications & language"
+  },
+  "shell.top": {
+    "zh-TW": "正上方",
+    "en": "Top view"
+  },
+  "shell.center": {
+    "zh-TW": "置中",
+    "en": "Center"
+  },
+  "shell.measure": {
+    "zh-TW": "量測",
+    "en": "Measure"
+  },
+  "shell.point": {
+    "zh-TW": "指示",
+    "en": "Point"
+  },
+  "shell.fog": {
+    "zh-TW": "迷霧",
+    "en": "Fog"
+  },
+  "shell.secret": {
+    "zh-TW": "共用暗骰",
+    "en": "Shared secret roll"
+  },
+  "shell.coordinates": {
+    "zh-TW": "座標",
+    "en": "Coordinates"
+  },
+  "shell.objectPriority": {
+    "zh-TW": "物件優先",
+    "en": "Prefer objects"
+  },
+  "launcher.ready": {
+    "zh-TW": "核心已啟動。若瀏覽器未開啟，請複製以下網址：",
+    "en": "Core started. If the browser did not open, copy this URL:"
+  },
+  "launcher.stop": {
+    "zh-TW": "輸入 q 並按 Enter，或按 Ctrl+C 結束服務。",
+    "en": "Type q then Enter, or press Ctrl+C to stop."
+  },
+  "launcher.browserFailed": {
+    "zh-TW": "無法自動開啟瀏覽器。請手動開啟上方網址。",
+    "en": "Could not open the browser. Open the URL above manually."
+  },
+  "launcher.stopped": {
+    "zh-TW": "本機服務已結束。",
+    "en": "Local service stopped."
+  },
+  "launcher.failure": {
+    "zh-TW": "啟動失敗：{reason}",
+    "en": "Startup failed: {reason}"
+  },
+  "launcher.lockCleanupFailed": {
+    "zh-TW": "無法清除本機服務鎖。請確認資料夾可寫後再啟動。",
+    "en": "The local service lock could not be removed. Check that the folder is writable before restarting."
+  },
+  "error.PORTABLE_LOCATION": {
+    "zh-TW": "無法寫入可攜資料夾。請將整份 OpenKeg（含 UserData）移到你有寫入權限的位置，再以一般權限啟動。",
+    "en": "The portable folder is not writable. Move the whole OpenKeg folder, including UserData, to a location you can write to, then launch it as a standard user."
+  },
+  "error.INVALID": {
+    "zh-TW": "資料格式不正確。",
+    "en": "The data format is invalid."
+  },
+  "error.CAPACITY": {
+    "zh-TW": "資料超過允許的容量或數量。",
+    "en": "The data exceeds an allowed size or count."
+  },
+  "error.DEPTH": {
+    "zh-TW": "資料結構過深或過於複雜。",
+    "en": "The data is too deeply nested or complex."
+  },
+  "error.PATH": {
+    "zh-TW": "檔名或資料位置不安全。",
+    "en": "The filename or data location is unsafe."
+  },
+  "error.CONFLICT": {
+    "zh-TW": "同名資料的內容不同，請改名後重試。",
+    "en": "Different content already uses this name. Rename and retry."
+  },
+  "error.INTEGRITY": {
+    "zh-TW": "檔案內容不完整或已變更。",
+    "en": "The file is incomplete or its content has changed."
+  },
+  "error.IO": {
+    "zh-TW": "無法讀寫資料。請檢查空間、檔案鎖定，或將整份軟體移到可寫位置。",
+    "en": "Unable to read or write data. Check disk space and file locks, or move the entire app to a writable folder."
+  },
+  "error.AUTH": {
+    "zh-TW": "本機授權無效。請使用啟動器提供的網址。",
+    "en": "Local authorization is invalid. Use the URL from the launcher."
+  },
+  "error.FORBIDDEN": {
+    "zh-TW": "目前沒有執行此操作的權限。",
+    "en": "You do not have permission for this operation."
+  },
+  "error.NOT_FOUND": {
+    "zh-TW": "找不到指定資料。",
+    "en": "The requested data was not found."
+  },
+  "error.VERSION": {
+    "zh-TW": "不支援此資料或協定版本。",
+    "en": "This data or protocol version is not supported."
+  },
+  "error.STALE": {
+    "zh-TW": "資料已更新，請重新取得最新狀態。",
+    "en": "The state has changed. Retrieve the latest state."
+  },
+  "error.BUSY": {
+    "zh-TW": "此資料夾已由另一個核心使用，或有未完成操作。",
+    "en": "Another core is using this folder, or an operation is still pending."
+  },
+  "error.PORT": {
+    "zh-TW": "指定連接埠已被使用，請關閉衝突程式或改用自動連接埠。",
+    "en": "The requested port is occupied. Close the conflicting app or use an automatic port."
+  },
+  "error.CANCELLED": {
+    "zh-TW": "操作已取消。",
+    "en": "The operation was cancelled."
+  },
+  "error.DEDUP_FULL": {
+    "zh-TW": "此連線的命令記錄已滿，請重新同步。",
+    "en": "This connection’s command ledger is full. Resynchronize."
+  },
+  "capacity.near": {
+    "zh-TW": "房間容量接近上限。",
+    "en": "Room data is nearing its capacity."
+  },
+  "network.title": {
+    "zh-TW": "連線準備與診斷",
+    "en": "Connection preparation and diagnostics"
+  },
+  "network.listener": {
+    "zh-TW": "房間監聽",
+    "en": "Room listener"
+  },
+  "network.router": {
+    "zh-TW": "路由器對應",
+    "en": "Router mapping"
+  },
+  "network.firewall": {
+    "zh-TW": "防火牆授權",
+    "en": "Firewall permission"
+  },
+  "network.external": {
+    "zh-TW": "外網可達性",
+    "en": "External reachability"
+  },
+  "network.cleanup": {
+    "zh-TW": "路由器清理",
+    "en": "Router cleanup"
+  },
+  "network.candidates": {
+    "zh-TW": "查看連線碼中的候選位址",
+    "en": "View candidate addresses in the code"
+  },
+  "network.allow": {
+    "zh-TW": "允許本次房間通過防火牆…",
+    "en": "Allow this room through the firewall…"
+  },
+  "network.consentTitle": {
+    "zh-TW": "允許本次房間的連入連線？",
+    "en": "Allow incoming connections for this room?"
+  },
+  "network.consentBody": {
+    "zh-TW": "允許建立本次房間的防火牆規則？\n接著需要 Windows 管理員確認。\n關房時移除規則；取消可維持目前設定。",
+    "en": "Allow a firewall rule for this room?\nWindows will request administrator approval.\nThe rule is removed when the room closes; cancelling keeps current settings."
+  },
+  "network.guidance": {
+    "zh-TW": "請由不同網路的玩家測試連線。",
+    "en": "Test joining from another network."
+  },
+  "network.privateWan": {
+    "zh-TW": "路由器位址非公用，外網連線可能受限。",
+    "en": "The router has a non-public address; internet access may be limited."
+  },
+  "network.residue": {
+    "zh-TW": "網路規則可能未清理，請核對本次房間連接埠。",
+    "en": "Network rules may remain. Check this room’s port."
+  },
+  "network.state.listening": {
+    "zh-TW": "本機正在監聽",
+    "en": "Listening locally"
+  },
+  "network.state.closed": {
+    "zh-TW": "已關閉",
+    "en": "Closed"
+  },
+  "network.state.pending": {
+    "zh-TW": "處理中（有時限）",
+    "en": "Pending (bounded)"
+  },
+  "network.state.offered": {
+    "zh-TW": "尚未授權",
+    "en": "Awaiting consent"
+  },
+  "network.state.disabled": {
+    "zh-TW": "區網模式：未執行",
+    "en": "LAN mode: not performed"
+  },
+  "network.state.mapped": {
+    "zh-TW": "路由器已回應對應成功",
+    "en": "Mapping acknowledged by router"
+  },
+  "network.state.unavailable": {
+    "zh-TW": "無可用的標準路由器介面",
+    "en": "No available standard router interface"
+  },
+  "network.state.rejected": {
+    "zh-TW": "操作遭拒或回應無效",
+    "en": "Rejected or invalid response"
+  },
+  "network.state.conflict": {
+    "zh-TW": "連接埠已有對應，未覆蓋",
+    "en": "Existing mapping; not overwritten"
+  },
+  "network.state.timeout": {
+    "zh-TW": "逾時",
+    "en": "Timed out"
+  },
+  "network.state.not_needed": {
+    "zh-TW": "沒有適用的私有 IPv4 位址",
+    "en": "No applicable private IPv4 address"
+  },
+  "network.state.active": {
+    "zh-TW": "本次規則已啟用",
+    "en": "Room rule active"
+  },
+  "network.state.denied": {
+    "zh-TW": "使用者取消管理員確認",
+    "en": "Administrator prompt cancelled"
+  },
+  "network.state.failed": {
+    "zh-TW": "失敗，請查看操作建議",
+    "en": "Failed; see guidance"
+  },
+  "network.state.removed": {
+    "zh-TW": "已清理／已無本次項目",
+    "en": "Removed / no owned entry remains"
+  },
+  "network.state.cleanup_failed": {
+    "zh-TW": "規則清理失敗，需手動核對",
+    "en": "Rule cleanup failed; inspect manually"
+  },
+  "network.state.cleanup_unknown": {
+    "zh-TW": "未收到規則清理確認，需手動核對",
+    "en": "Rule cleanup unconfirmed; inspect manually"
+  },
+  "network.state.unverified": {
+    "zh-TW": "尚未由不同網路實測",
+    "en": "Not tested from a different network"
+  },
+  "chat.input": {
+    "zh-TW": "公開聊天訊息",
+    "en": "Public chat message"
+  },
+  "chat.placeholder": {
+    "zh-TW": "公開訊息（最多 {maximum} 字）",
+    "en": "Public message (up to {maximum} characters)"
+  },
+  "chat.send": {
+    "zh-TW": "送出",
+    "en": "Send"
+  },
+  "chat.sending": {
+    "zh-TW": "送出中…",
+    "en": "Sending…"
+  },
+  "chat.retry": {
+    "zh-TW": "重試確認送出",
+    "en": "Retry to confirm delivery"
+  },
+  "chat.uncertain": {
+    "zh-TW": "結果未確認，請查詢原訊息。",
+    "en": "Unconfirmed. Check the original message."
+  },
+  "chat.disconnected": {
+    "zh-TW": "房間尚未連線或正在重新同步。",
+    "en": "The room is disconnected or synchronizing."
+  },
+  "chat.count": {
+    "zh-TW": "{count}／{maximum} 字；Shift+Enter 換行",
+    "en": "{count}/{maximum} characters; Shift+Enter for a new line"
+  },
+  "chat.empty": {
+    "zh-TW": "全房公開；只保留本次房間最近 {retained} 則。",
+    "en": "Public to the room; only the latest {retained} messages are retained for this session."
+  },
+  "chat.sent": {
+    "zh-TW": "已送出",
+    "en": "Sent"
+  },
+  "chat.tooLong": {
+    "zh-TW": "每則最多 {maximum} 字，目前 {count} 字；請縮短後再送出。",
+    "en": "The limit is {maximum} characters; this message has {count}. Shorten it before sending."
+  },
+  "chat.invalid": {
+    "zh-TW": "請輸入有效的非空白文字。",
+    "en": "Enter valid, nonblank text."
+  },
+  "error.CHAT_RATE": {
+    "zh-TW": "聊天送出過於頻繁，請稍候再試。",
+    "en": "Chat messages are being sent too quickly. Wait briefly and retry."
+  },
+  "error.RATE": {
+    "zh-TW": "場景工具操作太頻繁，請稍候再試。",
+    "en": "Too many scene tool actions. Wait a moment and try again."
+  },
+  "dice.animation": {
+    "zh-TW": "3D 骰子",
+    "en": "3D dice"
+  },
+  "dice.positionSaveFailed": {
+    "zh-TW": "無法儲存擲骰視窗位置，本頁仍會沿用目前位置。",
+    "en": "Could not save the dice window position. It will still be used on this page."
+  },
+  "dice.animationIdle": {
+    "zh-TW": "新結果會在此播放；歷史不重播。",
+    "en": "New results play here; history is not replayed."
+  },
+  "dice.animationEmpty": {
+    "zh-TW": "尚無擲骰結果",
+    "en": "No roll results yet"
+  },
+  "dice.animationResult": {
+    "zh-TW": "擲骰結果 · {name}\n點數：{values}\n總數：{total}",
+    "en": "Roll result · {name}\nValues: {values}\nTotal: {total}"
+  },
+  "dice.animationPlaying": {
+    "zh-TW": "擲骰中",
+    "en": "Rolling dice"
+  },
+  "dice.animationDone": {
+    "zh-TW": "即將關閉",
+    "en": "Closing shortly"
+  },
+  "dice.animationFailed": {
+    "zh-TW": "動畫無法播放；結果可在骰錄查看。",
+    "en": "Animation unavailable; the result remains in roll history."
+  },
+  "assets.preview": {
+    "zh-TW": "圖片素材預覽",
+    "en": "Image asset preview"
+  },
+  "assets.summary": {
+    "zh-TW": "分類：{category} · 已登錄 {count} 張",
+    "en": "Category: {category} · {count} registered images"
+  },
+  "assets.previewNote": {
+    "zh-TW": "素材異動後請重新掃描，更新此預覽。",
+    "en": "Rescan after changing assets to update this preview."
+  },
+  "assets.dimensions": {
+    "zh-TW": "原圖 {original} 像素 → 遊戲版本 {game} 像素",
+    "en": "Original {original} pixels → game {game} pixels"
+  },
+  "assets.sizes": {
+    "zh-TW": "原圖 {original} bytes · 遊戲版本 {game} bytes",
+    "en": "Original {original} bytes · game {game} bytes"
+  },
+  "assets.identity": {
+    "zh-TW": "素材識別與內容版本",
+    "en": "Asset identity and content versions"
+  },
+  "assets.empty": {
+    "zh-TW": "此分類尚無合法圖片。",
+    "en": "No valid images in this category."
+  },
+  "assets.scanning": {
+    "zh-TW": "正在檢查圖片…",
+    "en": "Checking images…"
+  },
+  "error.IMAGE_FORMAT": {
+    "zh-TW": "圖片內容與格式不符；只支援靜態 PNG、JPEG、WebP。",
+    "en": "Image content and format do not match. Only static PNG, JPEG and WebP are supported."
+  },
+  "error.IMAGE_ANIMATED": {
+    "zh-TW": "不支援動畫圖片。",
+    "en": "Animated images are not supported."
+  },
+  "error.IMAGE_CORRUPT": {
+    "zh-TW": "圖片損壞或內容已變更，請檢查原檔並重新載入。",
+    "en": "Image is corrupt or has changed. Check the original and reload."
+  },
+  "error.IMAGE_MISSING": {
+    "zh-TW": "找不到圖片",
+    "en": "Image not found"
+  },
+  "error.IMAGE_TRANSFER": {
+    "zh-TW": "圖片傳輸失敗",
+    "en": "Image transfer failed"
+  },
+  "error.IMAGE_LIMIT": {
+    "zh-TW": "圖片容量、邊長或總像素超過限制。請在外部另存縮小圖片後重試；原圖未修改。",
+    "en": "Image byte, edge or pixel limit exceeded. Save a smaller separate image externally and retry; the original is unchanged."
+  },
+  "error.IMAGE_BUDGET": {
+    "zh-TW": "{category} 額度不足：{count}/{countLimit} 件，{used}/{limit} 像素。變更未套用。",
+    "en": "{category} budget exceeded: {count}/{countLimit} placements, {used}/{limit} pixels. Changes were not applied."
+  },
+  "error.IMAGE_TIMEOUT": {
+    "zh-TW": "圖片解碼逾時，已停止處理。",
+    "en": "Image decoding timed out and was stopped."
+  },
+  "network.state.none": {
+    "zh-TW": "尚無清理結果",
+    "en": "No cleanup result yet"
+  },
+  "scene.tabs": {
+    "zh-TW": "場景列表",
+    "en": "Scene tabs"
+  },
+  "scene.add": {
+    "zh-TW": "＋ 新增場景",
+    "en": "＋ Add scene"
+  },
+  "scene.defaultNamePrefix": {
+    "zh-TW": "Scene",
+    "en": "Scene"
+  },
+  "scene.public": {
+    "zh-TW": "公開",
+    "en": "Public"
+  },
+  "scene.hidden": {
+    "zh-TW": "隱藏",
+    "en": "Hidden"
+  },
+  "scene.limit": {
+    "zh-TW": "已達 {maximum} 個場景上限",
+    "en": "Maximum of {maximum} scenes reached"
+  },
+  "scene.waiting": {
+    "zh-TW": "尚未選擇場景",
+    "en": "No scene selected"
+  },
+  "scene.choose": {
+    "zh-TW": "請選擇上方已公開的場景。",
+    "en": "Choose a published scene above."
+  },
+  "scene.waitPublic": {
+    "zh-TW": "正在等待 GM 建立或公開場景。",
+    "en": "Waiting for the GM to create or publish a scene."
+  },
+  "scene.empty": {
+    "zh-TW": "此場景尚無地圖。",
+    "en": "This scene has no maps yet."
+  },
+  "scene.manage": {
+    "zh-TW": "管理場景",
+    "en": "Manage scene"
+  },
+  "scene.rename": {
+    "zh-TW": "重新命名",
+    "en": "Rename"
+  },
+  "scene.name": {
+    "zh-TW": "場景名稱（1～40 字）",
+    "en": "Scene name (1–40 characters)"
+  },
+  "scene.hide": {
+    "zh-TW": "隱藏場景",
+    "en": "Hide scene"
+  },
+  "scene.publish": {
+    "zh-TW": "公開場景",
+    "en": "Publish scene"
+  },
+  "scene.delete": {
+    "zh-TW": "刪除場景",
+    "en": "Delete scene"
+  },
+  "scene.deleteTitle": {
+    "zh-TW": "刪除此場景？",
+    "en": "Delete this scene?"
+  },
+  "scene.deleteBody": {
+    "zh-TW": "將刪除場景與其中配置；原始素材檔案會保留。",
+    "en": "The scene and its configurations will be removed. Original assets will be kept."
+  },
+  "scene.left": {
+    "zh-TW": "向左移動",
+    "en": "Move left"
+  },
+  "scene.right": {
+    "zh-TW": "向右移動",
+    "en": "Move right"
+  },
+  "scene.leave": {
+    "zh-TW": "返回等待區",
+    "en": "Return to waiting"
+  },
+  "scene.summon": {
+    "zh-TW": "召集玩家至此場景",
+    "en": "Gather players in this scene"
+  },
+  "sceneLoad.loading": {
+    "zh-TW": "場景載入中",
+    "en": "Loading scene"
+  },
+  "sceneLoad.updating": {
+    "zh-TW": "正在更新場景 · 暫停場景操作",
+    "en": "Updating scene · Scene interaction paused"
+  },
+  "sceneLoad.error": {
+    "zh-TW": "場景配置載入失敗",
+    "en": "Scene configuration failed to load"
+  },
+  "sceneLoad.retry": {
+    "zh-TW": "重新載入場景",
+    "en": "Reload scene"
+  },
+  "sceneLoad.ready": {
+    "zh-TW": "● 最新版就緒",
+    "en": "● Latest scene ready"
+  },
+  "sceneLoad.substitute": {
+    "zh-TW": "◐ 含替代圖片",
+    "en": "◐ Using substitute images"
+  },
+  "sceneLoad.other": {
+    "zh-TW": "○ 其他場景／等待中",
+    "en": "○ Other scene / Waiting"
+  },
+  "sceneLoad.ended": {
+    "zh-TW": "GM 已離線，房間結束。重新加入需新連線碼。",
+    "en": "GM disconnected; room ended. Get a new code to rejoin."
+  },
+  "error.FORMULA_SYNTAX": {
+    "zh-TW": "公式語法無效，請使用數值、欄位引用與支援的運算。",
+    "en": "Invalid formula syntax. Use numbers, field references and supported operations."
+  },
+  "error.FORMULA_DEPTH": {
+    "zh-TW": "公式巢狀深度過大，請簡化括號或函數。",
+    "en": "Formula nesting is too deep. Simplify parentheses or functions."
+  },
+  "error.FORMULA_BUDGET": {
+    "zh-TW": "公式計算超過運算上限。",
+    "en": "Formula calculation exceeded its operation budget."
+  },
+  "error.FORMULA_NONFINITE": {
+    "zh-TW": "計算錯誤：結果不是有限數值。",
+    "en": "Calculation error: the result is not a finite number."
+  },
+  "error.FORMULA_DIV_ZERO": {
+    "zh-TW": "計算錯誤：不能除以零。",
+    "en": "Calculation error: division by zero."
+  },
+  "error.FORMULA_REFERENCE": {
+    "zh-TW": "引用的欄位或勾選格不存在，或類型無法引用。",
+    "en": "The referenced field or checkbox is missing or has an unsupported type."
+  },
+  "error.FORMULA_CYCLE": {
+    "zh-TW": "公式之間存在循環引用，請修正後再儲存。",
+    "en": "Formulas contain a dependency cycle. Fix it before saving."
+  },
+  "error.FORMULA_DEPENDENCY": {
+    "zh-TW": "計算錯誤：引用的公式尚無有效結果。",
+    "en": "Calculation error: a referenced formula has no valid result."
+  },
+  "error.TEMPLATE_DUPLICATE": {
+    "zh-TW": "規格具有重複的 Row 或欄位 ID。",
+    "en": "The template contains duplicate row or field IDs."
+  },
+  "error.TEMPLATE_SPECIAL": {
+    "zh-TW": "欄位類型與用途不相容，或數值用途重複。",
+    "en": "The field type and purpose are incompatible, or a numerical purpose is duplicated."
+  },
+  "error.ROLL_SYNTAX": {
+    "zh-TW": "快速骰只允許正向骰項加總，加減數值運算式；骰數須為固定整數。",
+    "en": "Quick rolls allow positive dice terms plus or minus numeric expressions. Dice counts must be fixed integers."
+  },
+  "error.ROLL_DICE_COUNT": {
+    "zh-TW": "快速骰合計必須包含 1～20 顆骰子。",
+    "en": "A quick roll must contain between 1 and 20 dice."
+  },
+  "error.ROLL_RANGE": {
+    "zh-TW": "快速骰修正值或可能結果超出安全數值範圍。",
+    "en": "The quick-roll modifier or a possible total exceeds the safe numeric range."
+  },
+  "card.copySuffix": {
+    "zh-TW": "（複製）",
+    "en": " (copy)"
+  },
+  "card.list": {
+    "zh-TW": "角卡列表 {count} / {maximum}",
+    "en": "Character cards {count} / {maximum}"
+  },
+  "card.number": {
+    "zh-TW": "角卡 {id}",
+    "en": "Card {id}"
+  },
+  "card.create": {
+    "zh-TW": "從規格建立",
+    "en": "Create from template"
+  },
+  "card.createOpen": {
+    "zh-TW": "建立並填寫",
+    "en": "Create and open"
+  },
+  "card.template": {
+    "zh-TW": "GM 本機規格",
+    "en": "GM local template"
+  },
+  "card.noTemplates": {
+    "zh-TW": "尚無規格，請先在首頁建立。",
+    "en": "No templates. Create one from the home screen first."
+  },
+  "card.copy": {
+    "zh-TW": "複製角卡",
+    "en": "Duplicate card"
+  },
+  "card.delete": {
+    "zh-TW": "刪除角卡",
+    "en": "Delete card"
+  },
+  "card.public": {
+    "zh-TW": "對所有 PL 公開",
+    "en": "Visible to all players"
+  },
+  "card.private": {
+    "zh-TW": "僅 GM 閱覽",
+    "en": "GM only"
+  },
+  "card.permissions": {
+    "zh-TW": "閱覽與設定權限",
+    "en": "Visibility and editing permissions"
+  },
+  "card.revokeWarning": {
+    "zh-TW": "取消公開將撤銷全部 PL 設定權，並關閉其角卡視窗。",
+    "en": "Making private revokes all PL editing grants and closes their card windows."
+  },
+  "card.deleteWarning": {
+    "zh-TW": "刪除角卡及下列跨場景棋子？規格與原圖保留。",
+    "en": "Delete this card and its tokens listed below? Templates and source images are kept."
+  },
+  "card.noTokens": {
+    "zh-TW": "關聯棋子：0；沒有受影響的場景。",
+    "en": "Associated tokens: 0; no scenes affected."
+  },
+  "card.loading": {
+    "zh-TW": "正在取得已授權角卡…",
+    "en": "Loading authorized character card…"
+  },
+  "card.retry": {
+    "zh-TW": "重試載入",
+    "en": "Retry loading"
+  },
+  "card.retryCommand": {
+    "zh-TW": "結果尚未確認；重送同一操作",
+    "en": "Outcome unconfirmed; retry the same operation"
+  },
+  "card.editable": {
+    "zh-TW": "可編輯；變更於確認或離開欄位後提交",
+    "en": "Editable; changes commit on confirmation or leaving the field"
+  },
+  "card.readonly": {
+    "zh-TW": "唯讀；沒有設定與快速擲骰權限",
+    "en": "Read only; editing and quick rolls are unavailable"
+  },
+  "card.name": {
+    "zh-TW": "角色名稱（選填）",
+    "en": "Character name (optional)"
+  },
+  "card.size": {
+    "zh-TW": "棋子占格尺寸",
+    "en": "Token grid size"
+  },
+  "card.imageNext": {
+    "zh-TW": "棋子圖片：未指定",
+    "en": "Token image: none"
+  },
+  "card.roll": {
+    "zh-TW": "快速擲骰",
+    "en": "Quick roll"
+  },
+  "card.calculationError": {
+    "zh-TW": "計算錯誤",
+    "en": "Calculation error"
+  },
+  "card.importData": {
+    "zh-TW": "匯入角卡資料",
+    "en": "Import filled card data"
+  },
+  "card.importHelp": {
+    "zh-TW": "匯入將取代目前填寫內容。",
+    "en": "Import replaces the current card values."
+  },
+  "card.chooseImage": {
+    "zh-TW": "從 GM 素材選圖",
+    "en": "Choose GM character image"
+  },
+  "card.uploadImage": {
+    "zh-TW": "選取圖片並上傳 GM",
+    "en": "Choose an image to upload to GM"
+  },
+  "card.clearImage": {
+    "zh-TW": "移除角卡圖片",
+    "en": "Clear card image"
+  },
+  "card.savedFile": {
+    "zh-TW": "本機角卡檔案",
+    "en": "Local saved card"
+  },
+  "card.managedImage": {
+    "zh-TW": "受管理角色圖片",
+    "en": "Managed character image"
+  },
+  "card.noSources": {
+    "zh-TW": "沒有可用檔案。",
+    "en": "No files available."
+  },
+  "card.transferring": {
+    "zh-TW": "正在驗證與傳送…可取消",
+    "en": "Validating and transferring… cancellation is available"
+  },
+  "card.contentApplied": {
+    "zh-TW": "角卡內容已更新。",
+    "en": "Card contents updated."
+  },
+  "card.partialImage": {
+    "zh-TW": "資料已匯入，圖片失敗；保留原圖。",
+    "en": "Values imported; image failed. Previous image retained."
+  },
+  "card.image": {
+    "zh-TW": "棋子圖片",
+    "en": "Token image"
+  },
+  "error.CARD_TEMPLATE": {
+    "zh-TW": "角卡規格快照不同，所有資料均未更動。",
+    "en": "Card template snapshots differ. All existing data was preserved."
+  },
+  "error.CARD_SCENE_BUDGET": {
+    "zh-TW": "以下場景的棋子圖片像素額度不足：{scenes}。",
+    "en": "Token image pixel budgets exceeded in these scenes: {scenes}."
+  },
+  "error.CARD_IMAGE_BUDGET": {
+    "zh-TW": "受影響場景的棋子圖片像素額度不足，請 GM 檢查。",
+    "en": "An affected scene exceeds its token image pixel budget. Ask the GM to check."
+  },
+  "token.create": {
+    "zh-TW": "生成棋子",
+    "en": "Generate token"
+  },
+  "token.find": {
+    "zh-TW": "尋找棋子",
+    "en": "Find token"
+  },
+  "token.delete": {
+    "zh-TW": "刪除棋子",
+    "en": "Delete token"
+  },
+  "token.deleteConfirm": {
+    "zh-TW": "刪除此棋子？無法復原。\n角卡與其他場景棋子保留。",
+    "en": "Delete this token? This cannot be undone.\nIts card and tokens in other scenes are kept."
+  },
+  "token.card": {
+    "zh-TW": "查看角卡",
+    "en": "View card"
+  },
+  "token.hide": {
+    "zh-TW": "隱藏棋子",
+    "en": "Hide token"
+  },
+  "token.publish": {
+    "zh-TW": "公開棋子",
+    "en": "Publish token"
+  },
+  "token.mode": {
+    "zh-TW": "全房棋子顯示模式",
+    "en": "Room token display mode"
+  },
+  "token.standing": {
+    "zh-TW": "站立模式",
+    "en": "Standing"
+  },
+  "token.flat": {
+    "zh-TW": "平貼地圖模式",
+    "en": "Flat on map"
+  },
+  "error.TOKEN_NO_MAP": {
+    "zh-TW": "此樓層沒有可完整容納棋子的可用地圖。",
+    "en": "No accessible map on this floor can contain the entire token."
+  },
+  "error.TOKEN_DUPLICATE": {
+    "zh-TW": "此角卡在目前場景已有棋子，請使用尋找棋子。",
+    "en": "This card already has a token in this scene. Use Find token."
+  },
+  "error.TOKEN_LOCATE": {
+    "zh-TW": "目前無法定位此棋子。",
+    "en": "This token cannot currently be located."
+  },
+  "error.TOKEN_FIT": {
+    "zh-TW": "棋子的全部占格必須位於同一張有效地圖內。",
+    "en": "The entire token must fit within one valid map."
+  },
+  "error.TOKEN_CARD_FIT": {
+    "zh-TW": "尺寸修改遭拒：所有關聯棋子必須留在原所屬地圖內。衝突場景：{scenes}",
+    "en": "Size change rejected: every related token must remain in its original map. Conflicting scenes: {scenes}"
+  },
+  "scene.deleteContents": {
+    "zh-TW": "刪除場景？無法復原。\n將刪除 {maps} 張地圖及 {tokens} 枚棋子。\n角卡與原始素材保留。",
+    "en": "Delete this scene? This cannot be undone.\nDeletes {maps} maps and {tokens} tokens.\nCards and source assets are kept."
+  },
+  "error.OPERATION_LOCKED": {
+    "zh-TW": "這枚棋子正在由其他操作使用，請稍後重試。",
+    "en": "This token is already being manipulated. Try again shortly."
+  },
+  "error.OPERATION_EXPIRED": {
+    "zh-TW": "操作鎖已失效，棋子已恢復原位。請重新拖曳。",
+    "en": "The operation lease expired. The token returned to its committed position. Start a new drag."
+  },
+  "token.chooseCard": {
+    "zh-TW": "選擇要查看的角卡",
+    "en": "Choose a character card to view"
+  },
+  "token.unnamed": {
+    "zh-TW": "未命名角卡 {number}",
+    "en": "Unnamed card {number}"
+  },
+  "token.gestureHint": {
+    "zh-TW": "Shift 自由旋轉 · Esc 取消",
+    "en": "Shift: free rotation · Esc: cancel"
+  },
+  "token.acquiring": {
+    "zh-TW": "正在取得操作鎖…",
+    "en": "Acquiring operation lease…"
+  },
+  "token.preview": {
+    "zh-TW": "放開以提交；Esc 取消。可繼續升降與縮放鏡頭。",
+    "en": "Release to commit; Esc to cancel. Camera height and zoom remain available."
+  },
+  "token.invalidDrop": {
+    "zh-TW": "落點無法完整容納棋子；放開將恢復原位。",
+    "en": "The entire token must fit one map. Releasing here restores its position."
+  },
+  "health.adjust": {
+    "zh-TW": "血量調整",
+    "en": "Adjust health"
+  },
+  "health.hint": {
+    "zh-TW": "負數扣血，正數治療；優先扣臨時 HP。",
+    "en": "Negative: damage; positive: heal. Temporary HP absorbs damage first."
+  },
+  "health.confirm": {
+    "zh-TW": "確認血量調整",
+    "en": "Confirm adjustment"
+  },
+  "health.cancel": {
+    "zh-TW": "取消",
+    "en": "Cancel"
+  },
+  "health.hp": {
+    "zh-TW": "HP {hp} / {maxHp}",
+    "en": "HP {hp} / {maxHp}"
+  },
+  "health.temp": {
+    "zh-TW": "臨時 HP {tempHp}",
+    "en": "Temporary HP {tempHp}"
+  },
+  "health.ac": {
+    "zh-TW": "AC {ac}",
+    "en": "AC {ac}"
+  },
+  "health.error": {
+    "zh-TW": "數值公式錯誤：{purposes}",
+    "en": "Numeric formula error: {purposes}"
+  },
+  "health.result": {
+    "zh-TW": "調整 {amount}；目前 HP {hp}",
+    "en": "Adjustment {amount}; current HP {hp}"
+  },
+  "health.resultTemp": {
+    "zh-TW": "調整 {amount}；目前 HP {hp}；臨時 HP {tempHp}",
+    "en": "Adjustment {amount}; current HP {hp}; temporary HP {tempHp}"
+  },
+  "health.overMaximum": {
+    "zh-TW": "目前 HP 已超過上限，本次治療保留 HP {hp} 不變。",
+    "en": "HP is above its maximum. This healing leaves HP at {hp}."
+  },
+  "error.HEALTH_UNAVAILABLE": {
+    "zh-TW": "缺少 HP／最大 HP，或最大 HP 公式出錯，無法調整血量。",
+    "en": "Health cannot be adjusted: HP or maximum HP is missing, or the maximum HP formula failed."
+  },
+  "status.edit": {
+    "zh-TW": "狀態圖示",
+    "en": "Status icons"
+  },
+  "status.count": {
+    "zh-TW": "已使用 {count}／{maximum} 種；點選以增加或移除。",
+    "en": "{count} / {maximum} types; select to add or remove."
+  },
+  "status.missing": {
+    "zh-TW": "圖示不可用：{id}",
+    "en": "Unavailable icon: {id}"
+  },
+  "status.loading": {
+    "zh-TW": "圖示載入中",
+    "en": "Loading icon"
+  },
+  "status.retry": {
+    "zh-TW": "重試圖示載入",
+    "en": "Retry icon loading"
+  },
+  "status.refresh": {
+    "zh-TW": "重新整理",
+    "en": "Refresh"
+  },
+  "status.refreshing": {
+    "zh-TW": "正在重新整理圖示…",
+    "en": "Refreshing icons…"
+  },
+  "status.refreshed": {
+    "zh-TW": "已重新整理狀態圖示。",
+    "en": "Status icons refreshed."
+  },
+  "status.warning": {
+    "zh-TW": "缺少 {count} 種圖示；略過 {invalid} 個素材。",
+    "en": "{count} icons missing; {invalid} assets skipped."
+  },
+  "error.STATUS_DUPLICATE": {
+    "zh-TW": "此棋子已使用該圖示。",
+    "en": "This token already has that icon."
+  },
+  "error.STATUS_LIMIT": {
+    "zh-TW": "每枚棋子最多使用 8 種狀態圖示。",
+    "en": "Each token can have at most 8 distinct status icons."
+  },
+  "error.STATUS_UNAVAILABLE": {
+    "zh-TW": "該圖示在本房間不可用，或已被移除。",
+    "en": "This icon is unavailable in this room or has already been removed."
+  },
+  "object.title": {
+    "zh-TW": "場景物件素材",
+    "en": "Scene object materials"
+  },
+  "object.material": {
+    "zh-TW": "圖片素材",
+    "en": "Image material"
+  },
+  "object.choose": {
+    "zh-TW": "選擇素材…",
+    "en": "Choose material…"
+  },
+  "object.preview": {
+    "zh-TW": "物件圖片預覽",
+    "en": "Object image preview"
+  },
+  "object.width": {
+    "zh-TW": "寬度（1～50 格）",
+    "en": "Width (1–50 cells)"
+  },
+  "object.depth": {
+    "zh-TW": "深度（1～50 格）",
+    "en": "Depth (1–50 cells)"
+  },
+  "object.height": {
+    "zh-TW": "高度（1～50 格）",
+    "en": "Height (1–50 cells)"
+  },
+  "object.mode": {
+    "zh-TW": "顯示模式",
+    "en": "Display mode"
+  },
+  "object.create": {
+    "zh-TW": "生成物件",
+    "en": "Generate object"
+  },
+  "object.refresh": {
+    "zh-TW": "重新掃描物件素材",
+    "en": "Rescan object materials"
+  },
+  "object.import": {
+    "zh-TW": "匯入外部物件圖片",
+    "en": "Import object image"
+  },
+  "object.unknown": {
+    "zh-TW": "結果未確認，請查詢原操作。",
+    "en": "Unconfirmed. Check the original operation."
+  },
+  "object.retry": {
+    "zh-TW": "確認生成結果",
+    "en": "Resolve creation receipt"
+  },
+  "error.OBJECT_FIT": {
+    "zh-TW": "物件旋轉後的範圍超出所屬地圖，請先縮小或移動。",
+    "en": "The rotated object exceeds its owning map. Resize or move it first."
+  },
+  "error.OBJECT_NO_MAP": {
+    "zh-TW": "目前聚焦樓層沒有能完整容納此物件的地圖。",
+    "en": "No map on the captured focus floor can contain this object."
+  },
+  "error.OBJECT_LIMIT": {
+    "zh-TW": "此場景已達 200 件物件上限（包含隱藏物件）。",
+    "en": "This scene has reached 200 objects, including hidden ones."
+  },
+  "object.delete": {
+    "zh-TW": "刪除物件",
+    "en": "Delete object"
+  },
+  "object.deleteConfirm": {
+    "zh-TW": "確定刪除此物件？原始圖片與其他物件不受影響。",
+    "en": "Delete this object? Original artwork and other objects are retained."
+  },
+  "object.toggleMode": {
+    "zh-TW": "站立／平貼",
+    "en": "Standing / flat"
+  },
+  "object.settings": {
+    "zh-TW": "GM 設定",
+    "en": "GM settings"
+  },
+  "object.public": {
+    "zh-TW": "公開物件",
+    "en": "Publish object"
+  },
+  "object.fogHidden": {
+    "zh-TW": "迷霧中遮蔽",
+    "en": "Hide in fog"
+  },
+  "object.replaceImage": {
+    "zh-TW": "更換圖片",
+    "en": "Replace image"
+  },
+  "object.editors": {
+    "zh-TW": "在線 PL 調整權限",
+    "en": "Online PL editors"
+  },
+  "object.gestureHint": {
+    "zh-TW": "Shift 自由旋轉",
+    "en": "Shift: free rotation"
+  },
+  "tools.color": {
+    "zh-TW": "個人工具顏色",
+    "en": "Personal tool color"
+  },
+  "tools.changeColor": {
+    "zh-TW": "變更顏色",
+    "en": "Change color"
+  },
+  "tools.colorValue": {
+    "zh-TW": "個人工具顏色 {color}",
+    "en": "Personal tool color {color}"
+  },
+  "tools.colorPending": {
+    "zh-TW": "尚未儲存",
+    "en": "Unsaved"
+  },
+  "tools.distance": {
+    "zh-TW": "每格距離",
+    "en": "Distance per grid"
+  },
+  "tools.distanceRange": {
+    "zh-TW": "0.01～10,000，最多 2 位小數；全房共用。",
+    "en": "0.01–10,000, up to 2 decimal places; shared by the room."
+  },
+  "tools.mouseHelp": {
+    "zh-TW": "中鍵平移 · 右鍵旋轉 · 滾輪縮放 · Esc 取消",
+    "en": "Middle: pan · Right: rotate · Wheel: zoom · Esc: cancel"
+  },
+  "keys.title": {
+    "zh-TW": "個人快捷鍵",
+    "en": "Personal keyboard shortcuts"
+  },
+  "keys.disabled": {
+    "zh-TW": "停用",
+    "en": "Disabled"
+  },
+  "keys.save": {
+    "zh-TW": "儲存設定",
+    "en": "Save settings"
+  },
+  "keys.defaults": {
+    "zh-TW": "還原預設鍵（待儲存）",
+    "en": "Restore default keys (save to apply)"
+  },
+  "keys.disableAll": {
+    "zh-TW": "停用全部鍵（待儲存）",
+    "en": "Disable all keys (save to apply)"
+  },
+  "keys.conflict": {
+    "zh-TW": "{key} 同時指定給「{first}」及「{second}」。請先停用或改開其中一項；原設定未變更。",
+    "en": "{key} is assigned to both {first} and {second}. Disable or reassign one action first; saved settings are unchanged."
+  },
+  "keys.saved": {
+    "zh-TW": "快捷鍵已儲存，場景提示已更新。",
+    "en": "Shortcuts saved; scene hints updated."
+  },
+  "error.DISTANCE": {
+    "zh-TW": "每格距離須為 0.01～10,000，最多 2 位小數。",
+    "en": "Distance per grid must be 0.01–10,000 with up to 2 decimal places."
+  },
+  "error.KEY_CONFLICT": {
+    "zh-TW": "快捷鍵設定衝突，請先停用或改開原動作。",
+    "en": "Shortcut conflict. Disable or reassign the existing action first."
+  },
+  "keys.forward": {
+    "zh-TW": "向畫面上方平移",
+    "en": "Pan up on screen"
+  },
+  "keys.left": {
+    "zh-TW": "向畫面左方平移",
+    "en": "Pan left on screen"
+  },
+  "keys.back": {
+    "zh-TW": "向畫面下方平移",
+    "en": "Pan down on screen"
+  },
+  "keys.right": {
+    "zh-TW": "向畫面右方平移",
+    "en": "Pan right on screen"
+  },
+  "keys.rotateLeft": {
+    "zh-TW": "向左旋轉",
+    "en": "Rotate left"
+  },
+  "keys.rotateRight": {
+    "zh-TW": "向右旋轉",
+    "en": "Rotate right"
+  },
+  "keys.rise": {
+    "zh-TW": "高度上升",
+    "en": "Raise height"
+  },
+  "keys.fall": {
+    "zh-TW": "高度下降",
+    "en": "Lower height"
+  },
+  "keys.zoomIn": {
+    "zh-TW": "放大",
+    "en": "Zoom in"
+  },
+  "keys.zoomOut": {
+    "zh-TW": "縮小",
+    "en": "Zoom out"
+  },
+  "keys.floorUp": {
+    "zh-TW": "前往上一層樓板",
+    "en": "Go up one floor"
+  },
+  "keys.floorDown": {
+    "zh-TW": "前往下一層樓板",
+    "en": "Go down one floor"
+  },
+  "music.title": {
+    "zh-TW": "全房背景音樂",
+    "en": "Room background music"
+  },
+  "music.pending": {
+    "zh-TW": "待播放音檔",
+    "en": "Pending track"
+  },
+  "music.current": {
+    "zh-TW": "目前曲目",
+    "en": "Current track"
+  },
+  "music.refresh": {
+    "zh-TW": "重新掃描音樂資料夾",
+    "en": "Refresh music folder"
+  },
+  "music.scanning": {
+    "zh-TW": "驗證音樂中，可取消；目前曲目繼續播放。",
+    "en": "Validating music; you can cancel. The current track keeps playing."
+  },
+  "music.play": {
+    "zh-TW": "播放",
+    "en": "Play"
+  },
+  "music.pause": {
+    "zh-TW": "暫停",
+    "en": "Pause"
+  },
+  "music.stop": {
+    "zh-TW": "停止",
+    "en": "Stop"
+  },
+  "music.loop": {
+    "zh-TW": "Loop 循環播放",
+    "en": "Loop this track"
+  },
+  "music.none": {
+    "zh-TW": "尚未選擇目前曲目",
+    "en": "No current track"
+  },
+  "music.volumeLabel": {
+    "zh-TW": "我的音量",
+    "en": "My volume"
+  },
+  "music.volume": {
+    "zh-TW": "我的音量：{percent}%",
+    "en": "My volume: {percent}%"
+  },
+  "music.volumeHint": {
+    "zh-TW": "只調整我的音量。",
+    "en": "Changes my volume only."
+  },
+  "music.selectionHint": {
+    "zh-TW": "選曲後按播放。",
+    "en": "Select a track, then press Play."
+  },
+  "music.remoteHint": {
+    "zh-TW": "由 GM 控制播放。",
+    "en": "Playback is controlled by the GM."
+  },
+  "music.loopOn": {
+    "zh-TW": "Loop：開啟",
+    "en": "Loop: on"
+  },
+  "music.loopOff": {
+    "zh-TW": "Loop：關閉",
+    "en": "Loop: off"
+  },
+  "music.enable": {
+    "zh-TW": "啟用房間音訊",
+    "en": "Enable room audio"
+  },
+  "music.blocked": {
+    "zh-TW": "瀏覽器尚未允許發聲。請點擊啟用房間音訊。",
+    "en": "The browser has not enabled audio. Click Enable room audio."
+  },
+  "music.status.playing": {
+    "zh-TW": "播放中",
+    "en": "Playing"
+  },
+  "music.status.paused": {
+    "zh-TW": "已暫停",
+    "en": "Paused"
+  },
+  "music.status.stopped": {
+    "zh-TW": "已停止",
+    "en": "Stopped"
+  },
+  "music.status.buffering": {
+    "zh-TW": "緩衝中",
+    "en": "Buffering"
+  },
+  "music.status.failed": {
+    "zh-TW": "本機播放失敗，可重新啟用音訊重試。",
+    "en": "Local playback failed. Enable audio to retry."
+  },
+  "music.status.blocked": {
+    "zh-TW": "等待啟用本機音訊",
+    "en": "Waiting for audio permission"
+  },
+  "error.MUSIC_FORMAT": {
+    "zh-TW": "不支援的音樂容器或編碼。僅支援 MP3、OGG Vorbis／Opus、WAV PCM。",
+    "en": "Unsupported music container or codec. Use MP3, OGG Vorbis/Opus, or WAV PCM."
+  },
+  "error.MUSIC_CORRUPT": {
+    "zh-TW": "音樂損毀或無法完整解碼；未更換目前曲目。",
+    "en": "The audio is damaged or cannot be fully decoded; the current track was not replaced."
+  },
+  "error.MUSIC_MISSING": {
+    "zh-TW": "找不到原音樂檔，請恢復檔案並重新掃描。",
+    "en": "The original audio file is missing. Restore it and refresh the folder."
+  },
+  "error.MUSIC_AUDIO": {
+    "zh-TW": "無法啟用本機音訊，請檢查音訊裝置後重試。",
+    "en": "Unable to enable local audio. Check your audio device and retry."
+  },
+  "error.MUSIC_SIZE": {
+    "zh-TW": "音樂檔超過 100 MiB，無法播放。",
+    "en": "The audio file exceeds 100 MiB and cannot be played."
+  },
+  "error.MUSIC_DURATION": {
+    "zh-TW": "音樂超過 30 分鐘，無法播放。",
+    "en": "The audio exceeds 30 minutes and cannot be played."
+  },
+  "error.MUSIC_INDEX": {
+    "zh-TW": "音樂索引無法讀取，請查看修復說明。",
+    "en": "Cannot read the music index. See repair details."
+  },
+  "save.title": {
+    "zh-TW": "GM 存讀檔",
+    "en": "GM saves and loading"
+  },
+  "save.scope": {
+    "zh-TW": "存檔不含原圖，請保留素材；含私密資料且未加密。",
+    "en": "Source images are excluded. Keep assets; saves contain unencrypted private data."
+  },
+  "save.manual": {
+    "zh-TW": "手動存檔",
+    "en": "Save now"
+  },
+  "save.enabled": {
+    "zh-TW": "啟用自動存檔",
+    "en": "Enable autosave"
+  },
+  "save.interval": {
+    "zh-TW": "自動存檔間隔",
+    "en": "Autosave interval"
+  },
+  "save.minutes": {
+    "zh-TW": "{minutes} 分鐘",
+    "en": "{minutes} minutes"
+  },
+  "save.retention": {
+    "zh-TW": "保留最近 3 份；停用不刪除舊存檔。",
+    "en": "Keeps the latest 3; disabling keeps existing saves."
+  },
+  "save.files": {
+    "zh-TW": "存檔清單",
+    "en": "Save files"
+  },
+  "save.manualFiles": {
+    "zh-TW": "手動存檔（不含原圖）",
+    "en": "Manual saves (images not included)"
+  },
+  "save.automaticFiles": {
+    "zh-TW": "自動存檔（不含原圖）",
+    "en": "Autosaves (images not included)"
+  },
+  "save.previous": {
+    "zh-TW": "上一頁",
+    "en": "Previous page"
+  },
+  "save.next": {
+    "zh-TW": "下一頁",
+    "en": "Next page"
+  },
+  "save.writing": {
+    "zh-TW": "正在寫入及驗證存檔，房間可繼續操作。",
+    "en": "Writing and verifying the save. You can keep using the room."
+  },
+  "save.saved": {
+    "zh-TW": "存檔完成（{bytes} 位元組）。",
+    "en": "Saved ({bytes} bytes)."
+  },
+  "save.bytes": {
+    "zh-TW": "{bytes} 位元組",
+    "en": "{bytes} bytes"
+  },
+  "save.empty": {
+    "zh-TW": "此分類尚無存檔。",
+    "en": "No saves in this category."
+  },
+  "save.recoveryFiles": {
+    "zh-TW": "讀檔前復原快照（不含原圖）",
+    "en": "Pre-load recovery snapshots (images not included)"
+  },
+  "save.load": {
+    "zh-TW": "讀取所選存檔／還原快照",
+    "en": "Load selected save / restore snapshot"
+  },
+  "save.loading": {
+    "zh-TW": "正在驗證存檔、等待確認或建立復原快照；完成前可取消。",
+    "en": "Validating, awaiting confirmation or writing recovery. You can cancel before replacement."
+  },
+  "save.loadImpact": {
+    "zh-TW": "讀取存檔將重置全房狀態：\n關閉視窗，取消草稿、拖曳與傳輸；未送達 GM 的變更可能遺失。\n清空聊天及全部骰錄，停止音樂；這些內容無法復原。\n撤銷 PL 角卡設定權與物件授權，所有人回等待區。\n先建立讀檔前復原快照；連線與個人設定保留。",
+    "en": "Loading resets the room for everyone:\nCloses windows and cancels drafts, drags and transfers; changes not received by the GM may be lost.\nClears chat and all roll history and stops music; these cannot be restored.\nRevokes PL card editing and object grants; everyone returns to the waiting area.\nCreates a recovery snapshot first; connections and personal settings are kept."
+  },
+  "save.missingImages": {
+    "zh-TW": "缺失或變更的圖片／圖示：{count} 項，將顯示替代圖。",
+    "en": "{count} images or icons are missing or changed; placeholders will be shown."
+  },
+  "save.recoveryScope": {
+    "zh-TW": "聊天、骰錄與音樂無法復原。",
+    "en": "Chat, roll history and music cannot be restored."
+  },
+  "backup.title": {
+    "zh-TW": "完整備份",
+    "en": "Complete backup"
+  },
+  "backup.export": {
+    "zh-TW": "匯出目前房間完整備份",
+    "en": "Export current room backup"
+  },
+  "backup.import": {
+    "zh-TW": "選擇並匯入完整備份",
+    "en": "Select and import backup"
+  },
+  "backup.download": {
+    "zh-TW": "下載已完成的備份",
+    "en": "Download completed backup"
+  },
+  "backup.progress": {
+    "zh-TW": "備份處理進度",
+    "en": "Backup progress"
+  },
+  "backup.scope": {
+    "zh-TW": "包含房間、規格及原圖；不含音樂與未引用素材。",
+    "en": "Includes the room, templates and source images; excludes music and unused assets."
+  },
+  "backup.privacy": {
+    "zh-TW": "含私密資料且未加密，分享前請確認。",
+    "en": "Contains unencrypted private data. Check before sharing."
+  },
+  "backup.loadHint": {
+    "zh-TW": "匯入後請到「存檔」讀取。",
+    "en": "After importing, load it from Saves."
+  },
+  "backup.working": {
+    "zh-TW": "處理中：{bytes}／{total} bytes（傳輸完成後仍須驗證）",
+    "en": "Processing: {bytes}/{total} bytes (verification follows transfer)"
+  },
+  "backup.exported": {
+    "zh-TW": "完整備份已驗證完成：{name}",
+    "en": "Complete backup verified: {name}"
+  },
+  "backup.imported": {
+    "zh-TW": "匯入已完成，請到存檔頁選擇：{name}",
+    "en": "Import complete. Select this file in Saves: {name}"
+  },
+  "error.BACKUP_MISSING": {
+    "zh-TW": "備份缺少原圖，請補齊或移除引用。",
+    "en": "Source images are missing. Restore them or remove their references."
+  },
+  "shell.exports": {
+    "zh-TW": "保存",
+    "en": "Save"
+  },
+  "export.title": {
+    "zh-TW": "保存到本機",
+    "en": "Save to this computer"
+  },
+  "export.choice": {
+    "zh-TW": "選擇目前有權保存的資料",
+    "en": "Choose currently authorized data"
+  },
+  "export.scope": {
+    "zh-TW": "保存單項資料與必要檔案；不含場景配置或音樂。",
+    "en": "Saves one item with required files; excludes scene layouts and music."
+  },
+  "export.card": {
+    "zh-TW": "完整角卡",
+    "en": "Complete card"
+  },
+  "export.template": {
+    "zh-TW": "規格快照 JSON",
+    "en": "Template snapshot JSON"
+  },
+  "export.map": {
+    "zh-TW": "地圖原圖",
+    "en": "Original map"
+  },
+  "export.character": {
+    "zh-TW": "角色原圖",
+    "en": "Original character image"
+  },
+  "export.object": {
+    "zh-TW": "物件原圖",
+    "en": "Original object image"
+  },
+  "export.save": {
+    "zh-TW": "保存到本機",
+    "en": "Save to this computer"
+  },
+  "export.empty": {
+    "zh-TW": "目前沒有可保存資料",
+    "en": "No data is currently available to save"
+  },
+  "export.working": {
+    "zh-TW": "正在保存：{bytes}／{total} bytes",
+    "en": "Saving: {bytes}/{total} bytes"
+  },
+  "export.saved": {
+    "zh-TW": "已正式保存至 UserData/{path}",
+    "en": "Saved to UserData/{path}"
+  },
+  "export.importCard": {
+    "zh-TW": "匯入已保存角卡",
+    "en": "Import a saved card"
+  },
+  "export.importHint": {
+    "zh-TW": "建立新卡；僅 GM 可閱覽，無 PL 授權或棋子。",
+    "en": "Creates a GM-only card, without PL grants or tokens."
+  },
+  "export.gmScope": {
+    "zh-TW": "保存已確認的角卡、規格與原圖。",
+    "en": "Saves confirmed card values, its template and source images."
+  },
+  "export.gmWorking": {
+    "zh-TW": "正在驗證及保存角卡…",
+    "en": "Validating and saving the card…"
+  },
+  "error.CARD_UNSAVED": {
+    "zh-TW": "請先完成角卡修改，再保存。",
+    "en": "Finish applying card edits before saving."
+  },
+  "help.controls": {
+    "zh-TW": "操作說明",
+    "en": "Controls"
+  },
+  "help.details": {
+    "zh-TW": "詳細說明",
+    "en": "Details"
+  },
+  "help.troubleshooting": {
+    "zh-TW": "連線排障",
+    "en": "Connection help"
+  },
+  "help.recovery": {
+    "zh-TW": "復原限制",
+    "en": "Recovery limits"
+  },
+  "help.missingFiles": {
+    "zh-TW": "缺件清單",
+    "en": "Missing files"
+  },
+  "room.joinPasswordHelp": {
+    "zh-TW": "必填英數符號，不含空白。",
+    "en": "Required: English letters, digits or symbols; no spaces."
+  },
+  "room.closeBody": {
+    "zh-TW": "關閉房間？全部 PL 將斷線。重新加入需新連線碼與身分。",
+    "en": "Close the room? All PLs will disconnect. Rejoining requires a new code and identity."
+  },
+  "network.troubleshootingBody": {
+    "zh-TW": "確認房間仍開啟，並使用最新連線碼。\n外網連線請檢查防火牆、路由器 TCP 對應及 ISP 限制。\n路由器對應成功仍須由不同網路實測。",
+    "en": "Check that the room is open and use its latest code.\nFor internet access, check the firewall, router TCP forwarding and ISP restrictions.\nSuccessful router mapping still needs a test from another network."
+  },
+  "network.cleanupHelp": {
+    "zh-TW": "在 Windows 防火牆及路由器核對本次 TCP 連接埠，只移除對應的 TRPG 房間規則。",
+    "en": "Check this TCP port in Windows Firewall and the router. Remove only the matching TRPG room rules."
+  },
+  "status.sourceHelp": {
+    "zh-TW": "請由 GM 將靜態 PNG、JPEG 或 WebP 放入 UserData/StatusIcons，然後按「重新整理」。",
+    "en": "The GM can add static PNG, JPEG or WebP files to UserData/StatusIcons and select Refresh."
+  },
+  "status.warningHelp": {
+    "zh-TW": "缺失圖示的原標記保留，不會替換為其他圖示。",
+    "en": "Missing icon markers are retained and never replaced with other icons."
+  },
+  "card.noFileSources": {
+    "zh-TW": "請將同規格角卡放入 UserData/Cards。",
+    "en": "Add a matching card to UserData/Cards."
+  },
+  "card.noImageSources": {
+    "zh-TW": "請將角色圖片放入 UserData/CharacterImages。",
+    "en": "Add character images to UserData/CharacterImages."
+  },
+  "card.imageFailureDetails": {
+    "zh-TW": "圖片失敗原因：{reason}",
+    "en": "Image failure: {reason}"
+  },
+  "viewport.repairHelp": {
+    "zh-TW": "請重試；若持續失敗，檢查瀏覽器硬體加速設定。",
+    "en": "Retry. If it keeps failing, check browser hardware acceleration."
+  },
+  "music.sourceHint": {
+    "zh-TW": "將音檔放入 UserData/Music 後重新掃描。",
+    "en": "Add audio to UserData/Music, then rescan."
+  },
+  "music.indexRepair": {
+    "zh-TW": "修復或還原 UserData/Settings/music.json 後重新掃描；其他房間功能仍可使用。",
+    "en": "Repair or restore UserData/Settings/music.json, then rescan. Other room features still work."
+  },
+  "backup.openSaves": {
+    "zh-TW": "前往存檔",
+    "en": "Open Saves"
+  },
+  "export.materialScope": {
+    "zh-TW": "保存規格 JSON 或原圖；完整角卡請從角卡視窗保存。",
+    "en": "Save template JSON or original images. Save complete cards from their card windows."
+  },
+  "error.SANDBOX": {
+    "zh-TW": "Windows 無法啟動圖片隔離處理，圖片未載入。請檢查發行包完整性及 Windows 執行權限。",
+    "en": "Windows could not start image isolation. The image was blocked. Check the package and Windows permissions."
+  },
+  "error.EDITOR_SCAN_REQUIRED": {
+    "zh-TW": "請先成功重新掃描地圖素材，再編輯或套用草稿。",
+    "en": "Rescan map images successfully before editing or applying the draft."
+  },
+  "error.SECURITY_RATE": {
+    "zh-TW": "異常密集的傳輸已阻擋，請稍後再試。",
+    "en": "Excessive transfer activity was blocked. Try again later."
+  },
+  "error.SECURITY_STORAGE": {
+    "zh-TW": "遠端圖片已達儲存限額或磁碟空間不足，本次圖片未儲存。",
+    "en": "The remote image storage limit was reached or disk space is low. This image was not saved."
+  },
+  "error.SECURITY_FRAME": {
+    "zh-TW": "不完整的異常傳輸已中止。",
+    "en": "An incomplete transfer was stopped."
+  },
+  "security.title": {
+    "zh-TW": "已阻擋異常傳輸",
+    "en": "Abnormal transfer blocked"
+  },
+  "security.body": {
+    "zh-TW": "收到的資料未通過安全檢查，或傳輸超過限制。相關資料或連線已阻擋；這不表示裝置已感染病毒。若持續發生，請離開房間或移除可疑連線。",
+    "en": "Received data failed a safety check or exceeded transfer limits. The affected data or connection was blocked. This does not mean your device is infected. If this continues, leave the room or remove the suspicious connection."
+  },
+  "security.count": {
+    "zh-TW": "本次啟動已攔截 {count} 次異常。",
+    "en": "Blocked {count} abnormal transfers during this launch."
+  },
+  "security.ack": {
+    "zh-TW": "我知道了",
+    "en": "Understood"
+  },
+  "export.sanitized": {
+    "zh-TW": "遠端圖片保存為「安全處理後的圖片」，保留解析度與透明度，移除附加內容；與來源檔案可能不同。角卡內的圖片亦同。",
+    "en": "Remote images are saved as safety-processed images, preserving resolution and transparency while removing extra content. Files may differ from the source. This also applies to images inside cards."
+  },
+  "export.savedSanitized": {
+    "zh-TW": "已正式保存安全處理後的圖片／角卡：UserData/{path}",
+    "en": "Saved safety-processed image/card: UserData/{path}"
+  },
+  "network.state.manual": {
+    "zh-TW": "使用手動入口（未驗證）",
+    "en": "Manual endpoint (unverified)"
+  },
+  "error.NETWORK_CONFIG": {
+    "zh-TW": "請填入公用 IPv4 或 IPv6 位址、1～65535 的外部 TCP 連接埠，以及 1024～65535 的本機 TCP 連接埠。請勿填網址或家中私有位址。",
+    "en": "Enter a public IPv4 or IPv6 address, an external TCP port from 1 to 65535, and a local TCP port from 1024 to 65535. Do not enter a URL or private home address."
+  },
+  "network.guide.open": {
+    "zh-TW": "連線協助",
+    "en": "Connection help"
+  },
+  "network.guide.close": {
+    "zh-TW": "收起連線協助",
+    "en": "Close connection help"
+  },
+  "network.guide.enabled": {
+    "zh-TW": "已啟用手動入口設定；本次開房將使用下方設定。",
+    "en": "Manual endpoint enabled for the next room."
+  },
+  "network.guide.intro": {
+    "zh-TW": "只有玩家無法加入時才需要這份協助。能正常連線的 GM 可以直接收起，繼續使用。",
+    "en": "Use this help only when players cannot join. If your room works, close it and continue."
+  },
+  "network.guide.check": {
+    "zh-TW": "1. 先確認基本事項\nGM 與玩家都使用同一版本，各自啟動軟體。\n玩家使用這次開房的完整連線碼及密碼；重新開房後請重新分享。\n開房後可使用「允許本次房間通過防火牆…」，閱讀確認內容後再決定；不要關閉整個防火牆。",
+    "en": "1. Check the basics\nThe GM and players must run the same version on their own computers.\nUse the full code and password for this room. Share the new code after reopening.\nAfter hosting, use “Allow this room through the firewall…” if needed. Read the confirmation first; do not disable the whole firewall."
+  },
+  "network.guide.router": {
+    "zh-TW": "2. 玩家在不同住處時，GM 需要能從外面進入的入口\n可以先在自己的路由器管理頁確認是否支援 UPnP 自動設定。\n若改用手動設定，建立一條 TCP 轉發：外部連接埠 → GM 電腦的區網 IPv4 與本機連接埠。不要使用 DMZ 或開放所有連接埠。\n手動入口填路由器顯示的公用 WAN IPv4；不要填 GM 電腦的 192.168.x.x 或 10.x.x.x。外部與本機連接埠可以不同，但必須與路由器規則一致。",
+    "en": "2. A GM needs an incoming route for players in another home\nCheck your own router settings for UPnP automatic setup.\nFor manual setup, forward one TCP port: external port → the GM computer’s LAN IPv4 and local port. Do not use DMZ or open all ports.\nEnter the router’s public WAN IPv4, not the computer’s 192.168.x.x or 10.x.x.x address. External and local ports may differ, but must match the router rule."
+  },
+  "network.guide.isp": {
+    "zh-TW": "3. 路由器沒有公用 IPv4 時\nWAN 位址若是 10.x.x.x、172.16～31.x.x、192.168.x.x 或 100.64～127.x.x，可能還有上一層路由器或電信業者限制；這不能單獨確診原因。\n可詢問電信業者：「我需要讓外部玩家主動連入家中的電腦，是否能提供可連入的公網 IPv4？」不一定需要固定 IP。\n玩家本身不需要申請公網 IPv4。",
+    "en": "3. If the router has no public IPv4\nA WAN address in 10.x.x.x, 172.16–31.x.x, 192.168.x.x or 100.64–127.x.x may indicate another router or an ISP restriction; it does not establish the exact cause.\nAsk your ISP: “Can you provide a public IPv4 that allows incoming connections to my home computer?” A static IP is not necessarily required.\nPlayers do not need their own public IPv4."
+  },
+  "network.guide.limits": {
+    "zh-TW": "4. IPv4 與 IPv6 的限制\n雙方有可互通的 IPv6 時，可以直接使用 IPv6；GM 有雙協定入口時，兩種玩家可以一起加入。\n只有 IPv4 的玩家，無法只靠 GM 的 IPv6 位址加入。本軟體沒有外部中繼服務，也不能繞過電信業者的限制。\n對應成功或填入公用位址，都不代表外網已通。請讓不同網路的玩家實際加入。",
+    "en": "4. IPv4 and IPv6 limits\nIPv6 works when both sides have a usable IPv6 route. A GM with reachable endpoints for both families can host both kinds of players.\nAn IPv4-only player cannot join using only the GM’s IPv6 address. This app has no external relay and cannot bypass ISP restrictions.\nA mapping or public address does not prove reachability. Test with a player on another network."
+  },
+  "network.guide.current": {
+    "zh-TW": "本次房間的入口資訊",
+    "en": "This room’s endpoint information"
+  },
+  "network.guide.ipv4.public_candidate": {
+    "zh-TW": "IPv4：連線碼有公用位址，仍需外網玩家實測。",
+    "en": "IPv4: the code includes a public address; an external player must still test it."
+  },
+  "network.guide.ipv4.no_public_candidate": {
+    "zh-TW": "IPv4：連線碼沒有公用位址；不同住處且只有 IPv4 的玩家可能無法加入。",
+    "en": "IPv4: the code has no public address; IPv4-only players in another home may be unable to join."
+  },
+  "network.guide.ipv6.public_candidate": {
+    "zh-TW": "IPv6：連線碼有公用位址，玩家也需要可互通的 IPv6。",
+    "en": "IPv6: the code includes a public address; players also need a usable IPv6 route."
+  },
+  "network.guide.ipv6.no_public_candidate": {
+    "zh-TW": "IPv6：連線碼沒有公用位址。",
+    "en": "IPv6: the code has no public address."
+  },
+  "network.guide.localPort": {
+    "zh-TW": "本次本機 TCP 連接埠：{port}。下列是本機候選位址，請選擇與路由器相連的網卡。",
+    "en": "Local TCP port: {port}. The addresses below belong to this computer; choose the adapter connected to your router."
+  },
+  "network.guide.manualActive": {
+    "zh-TW": "手動公布的入口：{host} : {port}（尚未驗證外網可達）。",
+    "en": "Manually advertised endpoint: {host} : {port} (external reachability unverified)."
+  },
+  "network.guide.reopen": {
+    "zh-TW": "需要變更入口時，請先記下需要的資訊，再關閉房間。\n回到建立房間，打開「連線協助」，啟用手動設定並填入公用位址、選定的本機連接埠與外部連接埠，再建立房間。\n原房間不會自動關閉；重新開房會讓玩家重新加入，並產生新的連線碼。",
+    "en": "To change the endpoint, note the required information and then close the room.\nOn the host form, open Connection help, enable manual setup, enter the public address and chosen local/external ports, then create the room.\nThis guide does not close your room. Reopening creates a new code and players must join again."
+  },
+  "network.guide.useManual": {
+    "zh-TW": "本次開房使用手動入口",
+    "en": "Use a manual endpoint for this room"
+  },
+  "network.guide.manualHelp": {
+    "zh-TW": "僅在你已了解路由器轉發設定時啟用；一般開房保持未勾選。\nIPv4 請與路由器轉發規則一致。本機埠可選 1024～65535 中未被占用的數字，外部埠為 1～65535。\n若使用公用 IPv6，填 GM 電腦的可達 IPv6，外部埠通常與本機埠相同，並確認路由器允許該埠連入。\n填寫資料只用於本次房間，不會自動修改路由器、驗證可達性或保存到磁碟。",
+    "en": "Enable only when you understand your router forwarding setup; leave unchecked for normal hosting.\nFor IPv4, match the router rule. Choose an unused local port from 1024 to 65535 and an external port from 1 to 65535.\nFor public IPv6, enter the GM computer’s reachable IPv6 address. External and local ports normally match; allow incoming traffic on that port in the router.\nThese values apply only to this room. They do not automatically configure the router, verify reachability or persist to disk."
+  },
+  "network.guide.field.host": {
+    "zh-TW": "公用 IPv4／IPv6 位址",
+    "en": "Public IPv4 / IPv6 address"
+  },
+  "network.guide.field.localPort": {
+    "zh-TW": "本機 TCP 連接埠",
+    "en": "Local TCP port"
+  },
+  "network.guide.field.port": {
+    "zh-TW": "外部 TCP 連接埠",
+    "en": "External TCP port"
+  },
+  "network.guide.cleanup": {
+    "zh-TW": "手動規則由你管理：關房只停止軟體監聽，不會刪除你手動建立的路由器規則。\n不再使用時，請自行移除該條規則。電腦區網位址改變時，也需要更新路由器設定。",
+    "en": "You manage manual rules: closing the room stops its listener but does not delete your router rule.\nRemove that rule when no longer needed. Update it if your computer’s LAN address changes."
+  }
+}

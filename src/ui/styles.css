@@ -1,0 +1,1994 @@
+/* ADR0034b: optional teaching/diagnostics retain visible focus and local scrolling. */
+.ui-details {
+  min-width: 0;
+  max-width: 100%;
+  margin-block: var(--room-gap);
+  overflow-wrap: anywhere;
+}
+.ui-details > summary {
+  cursor: pointer;
+  min-height: var(--help-summary-height);
+  padding: var(--room-gap);
+  color: var(--brown);
+}
+.ui-details > summary:focus-visible {
+  outline: var(--border) solid var(--focus);
+  outline-offset: var(--border);
+}
+.ui-details > :not(summary) {
+  max-height: var(--help-max-height);
+  overflow: auto;
+  white-space: pre-line;
+}
+.message-body {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.message-body ul {
+  padding-inline-start: var(--space);
+}
+.message-body li + li {
+  margin-block-start: var(--room-gap);
+}
+
+/* Original geometry/type baseline for synchronous natural-size measurement. Current density and fixed-row overrides live in compact.css (ADR0023c). */
+:root {
+  /* Token menu placement in rem/percent; retains independent scrolling at long translations. */
+  --token-menu-bottom: 3.5rem;
+  --token-menu-max-height: 45%;
+  --token-menu-layer: 4;
+  --token-menu-width: 24rem;
+  /* Historical template geometry for baseline measurement only; active270px row height follows TEMPLATE_EDITOR via compact.css. */
+  --template-cell-width: 320px;
+  --template-row-height: 360px;
+  --template-handle-width: 72px;
+  --template-action-width: 48px;
+  --template-min-viewport: 8rem;
+  --template-title-size: 1.25rem;
+  --template-formula-height: 4rem;
+  --template-actions-max: 35%;
+  --template-notice-max: 20%;
+  --template-chrome-max: 25%;
+  color-scheme: light;
+  --ink: #382719;
+  --muted: #6b5339;
+  --paper: #f5e8cb;
+  --paper-light: #fff5df;
+  --paper-inset: #fff8e7; /* Shared inset surface for readable history and controls. */
+  --edge: #ac8b5c;
+  --brown: #654028;
+  --brown-hover: #7e5332;
+  --focus: #185c80;
+  --focus-width: 3px; /* Inset focus stays visible inside native scroll containers. */
+  --work-ratio: calc(16 / 9); /* Complete work surfaces share the specification's 16:9 ratio. */
+  --space: 1rem;
+  --small-space: 0.5rem;
+  --border: 1px;
+  --radius: 0.35rem;
+  --font: clamp(14px, 1.05vw, 18px);
+  --title: clamp(1.5rem, 2.6vw, 2.8rem);
+  --sidebar: 22%;
+  --toolbar-toggle-inset: 2px; /* ADR0027a: non-color pressed cue without changing button bounds. */
+  --toolbar: 6.5%; /* ADR0023d: narrower tools leave more space for the orthographic viewport. */
+  --workspace-scene-track: 3.5fr; /* User-approved upper workspace to message-row height ratio. */
+  --control-label-gap: 6px; /* Explicit title-to-control separation, independent of compact line height. */
+  --help-max-height: 12rem; /* Optional instructions scroll within their owning panel. */
+  --help-summary-height: 1.8rem; /* Keyboard/pointer target remains distinct at compact typography. */
+  --card-create-min-width: 640px; /* Preferred creation dialog size, capped by the viewport. */
+  --card-create-min-height: 480px;
+  --shadow: 0 1rem 3rem #37231626;
+  /* Room form geometry and spacing, in rem to follow readable language sizing. */
+  --room-width: 46rem;
+  --room-gap: 0.4rem;
+  --room-margin: 0.8rem;
+  --room-padding: 0.6rem;
+  --room-button-margin: 0.25rem;
+  --room-code-height: 7rem;
+  --room-list-indent: 1.2rem;
+  /* Chat geometry follows readable rem text and an independent scrolling history. */
+  --history-min: 2rem; /* Chat and dice histories retain a keyboard-scrollable minimum. */
+  --chat-input-height: 2.6rem;
+  --chat-input-max: 6rem;
+  --chat-sender-size: 0.75rem;
+  --dice-add-width: 3.5rem; /* Bound the add button so the die row has room for -All. */
+  --dice-count-width: 2ch; /* The shared 20-die limit fits in two digits. */
+  --dice-clear-width: 2.4rem; /* Align the per-type clear buttons across the seven rows. */
+  --sidebar-navigation-max: 45%;
+  --sidebar-secret-max: 25%;
+  /* Scene navigation reserves renderer space while long labels and menus scroll. */
+  --scene-tabs-max: 45%;
+  --scene-control-gap: 0.4rem;
+  font-family: "Segoe UI", "Microsoft JhengHei", sans-serif;
+  font-size: var(--font);
+  color: var(--ink);
+  background: #28221d;
+}
+.template-library,
+.template-editor {
+  flex: 1 1 auto;
+  min-height: 0;
+  min-width: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+}
+.template-frame .header,
+.template-frame .footer {
+  flex: 0 0 auto;
+  max-height: var(--template-chrome-max);
+}
+.template-editor > *,
+.template-library > * {
+  flex-shrink: 0;
+}
+.template-editor > .template-viewport,
+.template-library > .template-list {
+  flex-shrink: 1;
+}
+.template-editor h1,
+.template-library h1 {
+  font-size: var(--template-title-size);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.template-library {
+  width: 100%;
+}
+.template-list {
+  overflow: auto;
+  min-height: 0;
+  flex: 1 1 auto;
+}
+.template-library-entry {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space);
+  padding: var(--small-space);
+  border-bottom: var(--border) solid var(--edge);
+  overflow-wrap: anywhere;
+}
+.template-label {
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+  overflow-wrap: anywhere;
+}
+.template-actions,
+.template-conflict {
+  flex-shrink: 0;
+  max-height: var(--template-actions-max);
+  overflow: auto;
+}
+.template-message {
+  margin: 0;
+  flex-shrink: 0;
+  max-height: var(--template-notice-max);
+  overflow: auto;
+  color: var(--brown);
+}
+.template-dirty {
+  overflow-wrap: anywhere;
+}
+.template-viewport {
+  flex: 1 1 auto;
+  min-height: var(--template-min-viewport);
+  min-width: 0;
+  overflow: auto;
+  border: var(--border) solid var(--edge);
+  background: var(--paper-light);
+}
+.template-canvas {
+  position: relative;
+}
+.template-row {
+  position: absolute;
+  display: flex;
+  align-items: stretch;
+}
+.template-handle {
+  width: var(--template-handle-width);
+  flex: 0 0 var(--template-handle-width);
+  cursor: grab;
+}
+.template-cell {
+  width: var(--template-cell-width);
+  flex-shrink: 0;
+  overflow: auto;
+  padding: var(--small-space);
+  border: var(--border) solid var(--edge);
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+}
+.template-cell > * {
+  flex-shrink: 0;
+}
+.template-cell textarea {
+  min-height: var(--template-formula-height);
+  width: 100%;
+  resize: vertical;
+}
+.template-add-column {
+  width: var(--template-action-width);
+  flex: 0 0 var(--template-action-width);
+  padding: var(--small-space);
+}
+.template-preview-row {
+  display: flex;
+  width: max-content;
+}
+.template-preview-cell {
+  flex-shrink: 0;
+  overflow: auto;
+  padding: var(--small-space);
+  border: var(--border) solid var(--edge);
+  content-visibility: auto;
+}
+.template-preview-cell > * {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.template-preview-cell h2 {
+  font-size: 1rem;
+}
+* {
+  box-sizing: border-box;
+}
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.scene-tabs {
+  display: flex;
+  flex: 0 1 auto;
+  max-height: var(--scene-tabs-max);
+  overflow: auto;
+  flex-wrap: wrap;
+  gap: var(--scene-control-gap);
+}
+.scene-tabs button[aria-pressed="true"] {
+  background: var(--brown);
+  color: var(--paper-light);
+}
+.scene-menu {
+  flex-basis: 100%;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--scene-control-gap);
+  padding: var(--small-space);
+  border: var(--border) solid var(--edge);
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.scene-rename {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--scene-control-gap);
+  width: 100%;
+}
+.scene-rename input {
+  flex: 1 1 auto;
+}
+.scene-message {
+  margin: auto;
+  max-width: 100%;
+  padding: var(--space);
+  text-align: center;
+}
+#scene-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--scene-control-gap);
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  min-width: 0;
+  max-width: 100%;
+}
+button,
+select {
+  border: var(--border) solid var(--edge);
+  border-radius: var(--radius);
+  background: var(--paper-light);
+  padding: 0.65rem 0.8rem;
+}
+button {
+  cursor: pointer;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+button:hover {
+  background: #e9d4aa;
+}
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex="0"]:focus-visible {
+  outline: var(--focus-width) solid var(--focus);
+  outline-offset: calc(-1 * var(--focus-width));
+}
+button[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+h1,
+h2,
+p {
+  overflow-wrap: anywhere;
+}
+h1 {
+  font-family: Georgia, "Microsoft JhengHei", serif;
+  font-size: var(--title);
+  font-weight: 600;
+  line-height: 1.3;
+  margin: var(--space) 0;
+}
+h2 {
+  font-size: 1.05rem;
+  margin: 0 0 var(--small-space);
+  padding-bottom: var(--small-space);
+  border-bottom: var(--border) solid var(--edge);
+}
+p {
+  line-height: 1.6;
+}
+.frame {
+  position: relative;
+  width: min(100vw, calc(100vh * var(--work-ratio)));
+  height: min(100vh, calc(100vw / var(--work-ratio)));
+  aspect-ratio: var(--work-ratio);
+  display: flex;
+  flex-direction: column;
+  padding: var(--space);
+  overflow: hidden;
+  border: var(--border) solid var(--edge);
+  background:
+    radial-gradient(ellipse at 25% 10%, #fff9e8ab, transparent 60%),
+    repeating-linear-gradient(95deg, transparent 0 5px, #b6966310 6px 7px), var(--paper);
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space);
+  border-bottom: var(--border) solid var(--edge);
+  padding-bottom: var(--small-space);
+  flex: 0 1 auto;
+  overflow: auto;
+}
+.brand {
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  overflow-wrap: anywhere;
+}
+.quiet {
+  background: transparent;
+  padding: var(--small-space);
+  font-size: 0.9rem;
+}
+.home-frame {
+  --home-shell-row-limit: 25%; /* Each shell row may use up to a quarter of the frame height. */
+  --home-title-size: clamp(
+    2rem,
+    4.5vw,
+    3.5rem
+  ); /* Homepage heading size follows viewport width with readable bounds. */
+  --home-subtitle-size: clamp(
+    1rem,
+    1.4vw,
+    1.25rem
+  ); /* The description stays readable and subordinate to the title. */
+  --home-intro-gap: clamp(
+    1rem,
+    4vh,
+    2.5rem
+  ); /* Use part of the former title gap for the subtitle and keep space above the actions. */
+}
+.home > h1 {
+  font-size: var(--home-title-size);
+  margin-block-end: var(--small-space);
+}
+.home > .home-subtitle {
+  font-size: var(--home-subtitle-size);
+  margin-block: 0 var(--home-intro-gap);
+}
+.home-frame > .header,
+.home-frame > .footer {
+  max-block-size: var(--home-shell-row-limit);
+  align-items: safe center;
+}
+.home-frame > .footer .language {
+  min-inline-size: 0;
+  justify-content: flex-end;
+  overflow-wrap: anywhere;
+}
+.home-frame > .footer .notification {
+  overflow-wrap: anywhere;
+}
+.home-footer-details {
+  display: grid;
+  justify-items: end;
+  min-inline-size: 0;
+  margin-inline-start: auto;
+}
+.home-footer-details select {
+  max-inline-size: 100%;
+}
+.home {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  text-align: center;
+  padding: clamp(1rem, 4vh, 3rem) var(--space);
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space);
+  max-width: 55rem;
+  margin: 0 auto 1.2rem;
+}
+.primary {
+  background: var(--brown);
+  color: var(--paper-light);
+  border-color: var(--brown);
+}
+.primary:hover {
+  background: var(--brown-hover);
+}
+.choice {
+  font-size: 1.3rem;
+  padding: 1.8rem var(--space);
+  box-shadow: var(--shadow);
+}
+.availability {
+  margin: var(--small-space);
+  font-size: 0.85rem;
+}
+.muted {
+  color: var(--muted);
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space);
+  flex: 0 1 auto;
+  overflow: auto;
+}
+.notification {
+  margin: var(--small-space) 0;
+  font-size: 0.9rem;
+}
+.language {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--small-space);
+  margin-left: auto;
+}
+.panel {
+  background: #f9edcfb8;
+  border: var(--border) solid var(--edge);
+  border-radius: var(--radius);
+  padding: var(--small-space);
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+}
+.workspace {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: var(--sidebar) minmax(0, 1fr) var(--toolbar);
+  grid-template-rows: minmax(0, var(--workspace-scene-track)) minmax(0, 1fr);
+  gap: var(--small-space);
+  padding-top: var(--small-space);
+}
+.message-row {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) var(--sidebar);
+  gap: var(--small-space);
+  min-height: 0;
+}
+.system-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin-bottom: var(--small-space);
+}
+.system-tabs button {
+  flex: 1 1 28%;
+  padding: var(--small-space);
+  font-size: 0.9rem;
+}
+.system-tabs button[aria-pressed="true"],
+.toolbar button[aria-pressed="true"], /* Share the established selected palette; Off keeps all existing base/hover rules. */
+button[data-action="downloads"][aria-pressed="true"] {
+  background: var(--brown);
+  color: var(--paper-light);
+}
+.panel-content {
+  margin-top: var(--space);
+  overflow-wrap: anywhere;
+}
+/* Navigation and the room-wide secret control remain reachable while feature content scrolls. */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.sidebar .system-tabs {
+  flex: 0 1 auto;
+  max-height: var(--sidebar-navigation-max);
+  overflow: auto;
+}
+.sidebar > [data-action="secret"] {
+  flex: 0 0 auto;
+  max-height: var(--sidebar-secret-max);
+  overflow: auto;
+}
+.sidebar > [data-action="secret"][aria-pressed="true"] {
+  background: var(--brown);
+  color: var(--paper-light);
+}
+.sidebar .panel-content {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+}
+.scene-area {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+.scene-tabs {
+  align-items: flex-start; /* A long tab wraps without stretching the other controls in its row. */
+  overflow-wrap: anywhere;
+  border-bottom: var(--border) solid var(--edge);
+  padding: var(--small-space);
+  overflow: auto;
+}
+.scene {
+  position: relative;
+  overflow-wrap: anywhere;
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  overflow: auto;
+  padding: var(--space);
+  background: #d6c49e;
+  border: var(--border) solid var(--edge);
+  color: var(--muted);
+  text-align: center;
+}
+/* Chapter13: fixed visual dimensions use named CSS values; text regions scroll without scaling. */
+.scene:has(.scene-viewport) {
+  --scene-label-width: 16rem;
+  --scene-hud-width: 90%;
+  --scene-hud-height: 35%;
+  --scene-overlay-inset: 0.6rem;
+  padding: 0;
+  display: block;
+  overflow: clip; /* Clip the fixed camera surface without permitting native focus/click scrolling. */
+}
+.scene-viewport {
+  position: absolute;
+  inset: 0;
+  overflow: clip; /* Internal menus scroll themselves; the coordinate origin must never scroll. */
+  outline-offset: -3px;
+}
+/* Tool pixels are a clipped, pointer-transparent overlay above map content. Values are CSS pixels. */
+.scene-viewport .scene-tool-overlay {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+.personal-settings {
+  display: grid;
+  min-width: 0;
+  gap: 0.5rem;
+  margin-block: 0.75rem;
+}
+.personal-settings label {
+  display: grid;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  gap: 0.25rem;
+}
+.personal-settings :is(input, select, button) {
+  max-width: 100%;
+  min-width: 0;
+}
+.tool-color-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--small-space);
+  overflow-wrap: anywhere;
+}
+.tool-color-swatch {
+  /* A fixed square with a visible outline even when the chosen RGB is the paper color. */
+  --tool-color-swatch-size: 1.25rem;
+  flex: none;
+  inline-size: var(--tool-color-swatch-size);
+  block-size: var(--tool-color-swatch-size);
+  border: 1px solid var(--ink);
+}
+.tool-color-anchor {
+  position: relative;
+  max-width: 100%;
+}
+.tool-color-picker {
+  /* Keep the native control laid out so the browser can anchor its picker to this button. */
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+.scene-key-hint {
+  overflow-wrap: anywhere;
+}
+.scene-viewport canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+/* Scene-only loading barrier; named values keep long translations readable without scaling. */
+.scene-load-overlay {
+  --load-inset: 1.25rem;
+  --load-layer: 5;
+  --spinner-size: 1.4rem;
+  --spinner-time: 1s;
+  --load-wash: #f2e5c9d9;
+  position: absolute;
+  inset: 0;
+  z-index: var(--load-layer);
+  display: flex;
+  flex-direction: column;
+  justify-content: safe center;
+  align-items: center;
+  gap: var(--small-space);
+  padding: var(--load-inset);
+  overflow: auto;
+  overflow-wrap: anywhere;
+  text-align: center;
+  background: var(--paper);
+}
+.scene-load-overlay[hidden] {
+  display: none;
+}
+.scene-load-overlay[data-phase="updating"] {
+  background: var(--load-wash);
+}
+.scene-load-overlay > * {
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.scene-spinner {
+  width: var(--spinner-size);
+  height: var(--spinner-size);
+  border: var(--border) solid var(--edge);
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: scene-spin var(--spinner-time) linear infinite;
+}
+@keyframes scene-spin {
+  to {
+    transform: rotate(1turn);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-spinner {
+    animation: none;
+  }
+}
+.scene-hud,
+.scene-readout {
+  position: absolute;
+  right: var(--scene-overlay-inset);
+  max-width: var(--scene-hud-width);
+  max-height: var(--scene-hud-height);
+  overflow: auto;
+  background: var(--paper-light);
+  color: var(--ink);
+  padding: var(--small-space);
+  border: var(--border) solid var(--edge);
+}
+.scene-hud {
+  top: var(--scene-overlay-inset);
+}
+.scene-readout {
+  bottom: var(--scene-overlay-inset);
+  pointer-events: none;
+}
+.scene-readout:empty {
+  display: none;
+}
+.scene-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.scene-image-label {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  max-width: min(var(--scene-label-width), 70%);
+  max-height: var(--scene-hud-height);
+  overflow: auto;
+  overflow-wrap: anywhere;
+  background: var(--paper-light);
+  color: var(--ink);
+  border: var(--border) solid var(--edge);
+  padding: var(--small-space);
+}
+.camera-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--small-space);
+}
+.camera-buttons button {
+  padding: var(--small-space);
+}
+.floor-control {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--small-space);
+  padding-block: var(--small-space);
+  border-bottom: var(--border) solid var(--edge);
+}
+.floor-control label {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.floor-control button {
+  display: block;
+  width: 100%;
+}
+.camera-focus {
+  margin-block: var(--small-space);
+}
+/* The GM spacing form separates its settings from every scene action below. */
+.camera-spacing {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--small-space);
+  border-block-end: var(--border) solid var(--edge);
+  padding-block-end: calc(var(--small-space) * var(--vertical-density));
+}
+.camera-spacing input {
+  width: 100%;
+}
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+}
+.toolbar button {
+  padding: var(--small-space);
+}
+.toolbar button[aria-pressed="true"] {
+  box-shadow: inset 0 0 0 var(--toolbar-toggle-inset) var(--paper-light); /* A pressed inner frame supplements color and aria-pressed, retaining the keyboard focus outline. */
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--small-space);
+}
+.dialog {
+  border: 2px solid var(--brown);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  max-width: min(90vw, 34rem);
+  max-height: 85vh;
+  overflow: auto;
+  padding: 1.5rem;
+  box-shadow: var(--shadow);
+}
+.dialog::backdrop {
+  background: #21180eb3;
+}
+@media (max-width: 700px) {
+  .choices {
+    grid-template-columns: 1fr;
+  }
+  .choice {
+    padding: var(--space);
+  }
+  .frame {
+    padding: var(--small-space);
+  }
+}
+/* Room forms keep readable text and scroll inside the fixed frame in long languages. */
+.room-page {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: var(--space);
+}
+.room-page > .panel {
+  max-width: var(--room-width);
+  margin: 0 auto;
+}
+.room-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--room-gap);
+  margin: var(--room-margin) 0;
+}
+.room-field input,
+.room-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  min-width: 0;
+  font: inherit;
+  padding: var(--room-padding);
+  background: var(--paper-light);
+  color: var(--ink);
+  border: var(--border) solid var(--edge);
+}
+.connection-code {
+  min-height: var(--room-code-height);
+  resize: vertical;
+  overflow-wrap: anywhere;
+}
+.room-page button {
+  margin: var(--room-button-margin);
+}
+.people-list {
+  padding-inline-start: var(--room-list-indent);
+  overflow-wrap: anywhere;
+}
+.people-list li {
+  margin-block: var(--room-margin);
+}
+.participant-status {
+  display: block;
+  color: var(--muted);
+  margin-block: var(--room-gap);
+}
+.participant-code {
+  border-top: var(--border) solid var(--edge);
+  margin-block: var(--room-margin);
+}
+/* Network diagnostics share the room's readable spacing and wrap long translated labels/IPs. */
+.network-status {
+  margin-block: var(--room-margin);
+  padding: var(--room-padding);
+  border: var(--border) solid var(--edge);
+  background: var(--paper-light);
+  overflow-wrap: anywhere;
+}
+/* Outer panel can scroll when translations grow; chat history and composer remain separate. */
+#chat-region {
+  display: flex;
+  flex-direction: column;
+  gap: var(--room-gap);
+}
+#chat-region h2 {
+  flex: 0 0 auto;
+  margin: 0;
+}
+.chat-history {
+  flex: 1 0 var(--history-min);
+}
+.chat-history,
+.roll-history {
+  min-height: var(--history-min);
+  overflow: auto;
+  overflow-wrap: anywhere;
+  background: var(--paper-inset);
+  padding-inline: var(--room-gap);
+}
+.chat-message {
+  margin: 0;
+  padding-block: var(--room-gap);
+  border-bottom: var(--border) solid var(--edge);
+}
+.chat-sender {
+  display: block;
+  font-size: var(--chat-sender-size);
+  color: var(--muted);
+}
+.chat-text {
+  display: block;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  unicode-bidi: plaintext;
+}
+.chat-compose {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: var(--room-gap);
+}
+.chat-input {
+  flex: 1 1 60%;
+  width: 100%;
+  min-height: var(--chat-input-height);
+  max-height: var(--chat-input-max);
+  resize: vertical;
+  background: var(--paper-light);
+  border: var(--border) solid var(--edge);
+  padding: var(--room-gap);
+}
+.chat-compose button {
+  flex: 1 1 auto;
+  padding: var(--room-gap);
+}
+.chat-status {
+  flex: 0 0 auto;
+  margin: 0;
+  font-size: var(--chat-sender-size);
+}
+.chat-input:focus-visible {
+  outline: var(--border) solid var(--focus);
+}
+/* Dice rows wrap translated controls; result text remains independently scrollable. */
+.dice-composer {
+  display: grid;
+  gap: var(--room-gap);
+  min-width: 0;
+}
+.dice-grid {
+  display: grid;
+  gap: var(--small-space);
+}
+.dice-choice {
+  display: grid;
+  grid-template-columns:
+    minmax(0, var(--dice-add-width)) minmax(var(--dice-count-width), max-content)
+    max-content minmax(0, var(--dice-clear-width));
+  align-items: center;
+  gap: var(--room-button-margin);
+}
+.dice-choice button {
+  min-width: 0;
+  padding-inline: var(--room-button-margin);
+  overflow-wrap: anywhere;
+}
+.dice-count {
+  text-align: center;
+  font-weight: bold;
+}
+.dice-constant {
+  display: grid;
+  gap: var(--room-gap);
+  overflow-wrap: anywhere;
+}
+.dice-constant input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.roll-history {
+  flex: 1 0 var(--history-min);
+}
+#roll-region {
+  display: flex;
+  flex-direction: column;
+  gap: var(--room-gap);
+}
+#roll-region h2 {
+  flex: 0 0 auto;
+  margin: 0;
+}
+.roll-result {
+  border-bottom: var(--border) solid var(--edge);
+  padding-bottom: var(--room-gap);
+}
+.roll-sender {
+  font-size: var(--chat-sender-size);
+  color: var(--muted);
+}
+.roll-sender,
+.roll-detail {
+  display: block;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.dice-status {
+  overflow-wrap: anywhere;
+}
+/* Room-level nonmodal overlay. Only the panel receives input; chat and other controls stay usable. */
+.dice-popup-layer {
+  --popup-width: 36rem; /* Three quarters of the original 48rem desktop cap. */
+  --popup-height: 26rem;
+  --popup-top: 4.5rem;
+  --popup-width-max: 58.5%; /* Three quarters of the original 78% room cap. */
+  --popup-height-max: 65%;
+  --popup-title-height: 3rem;
+  --popup-level: 21; /* Keep the draggable heading reachable when a card is underneath. */
+  position: absolute;
+  inset: 0;
+  z-index: var(--popup-level);
+  pointer-events: none;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: var(--popup-top);
+}
+.dice-animation {
+  --tray-height: 260px;
+  --tray-radius: 8px;
+  /* Add back a quarter of the fixed horizontal spacing to halve only the old text track. */
+  --popup-width-adjustment: calc((2 * (var(--border) + var(--room-padding)) + var(--room-gap)) / 4);
+  pointer-events: auto;
+  width: calc(min(var(--popup-width), var(--popup-width-max)) + var(--popup-width-adjustment));
+  height: min(var(--popup-height), var(--popup-height-max));
+  max-height: var(--popup-height-max);
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); /* Original tray width plus half of the original text width. */
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: var(--room-gap);
+  padding: var(--room-padding);
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  border: var(--border) solid var(--edge);
+  border-radius: var(--radius);
+  background: var(--paper-light);
+  box-shadow: var(--shadow);
+}
+.dice-animation[hidden] {
+  display: none;
+}
+.dice-animation h2 {
+  grid-column: 1 / -1;
+  max-height: var(--popup-title-height);
+  overflow: auto;
+  font-size: inherit;
+  margin: 0;
+  cursor: move;
+  touch-action: none;
+}
+.dice-animation .animation-result {
+  margin: 0;
+}
+.dice-animation .muted {
+  margin: 0;
+}
+.dice-popup-copy {
+  grid-column: 2;
+  grid-row: 2;
+  min-width: 0;
+  min-height: 0;
+  overflow: auto;
+}
+.dice-animation[data-state="fallback"] .dice-popup-copy {
+  grid-column: 1 / -1;
+}
+.dice-animation .dice-tray {
+  grid-column: 1;
+  grid-row: 2;
+  max-height: none;
+  height: 100%;
+}
+.dice-tray {
+  min-height: 0;
+  max-height: var(--tray-height);
+  overflow: auto;
+  border-radius: var(--tray-radius);
+  background: #382c24;
+}
+.dice-tray canvas {
+  display: block;
+  width: 100%;
+}
+.animation-result {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+/* Independent editor window keeps its own focus, scrolling and CSS-pixel controls at every language width. */
+:root {
+  /* Editor dimensions use CSS px/vw/vh/rem; these reversible layout values do not change the 200-grid product boundary. */
+  --editor-max-width: 1500px;
+  --editor-screen-width: 96vw;
+  --editor-screen-height: 92vh;
+  --editor-border: 2px;
+  --editor-radius: 12px;
+  --editor-shadow: 0 18px 80px #25180bb3;
+  --editor-backdrop: #22180bb3;
+  --editor-paper: #f3e6c7;
+  --editor-edge: #89613b;
+  --editor-sidebar-paper: #ead7af;
+  --editor-sidebar-edge: #ad8b5f;
+  --editor-title-min: 14rem;
+  --editor-sidebar-min: 12rem;
+  --editor-sidebar-share: 20%;
+  --editor-sidebar-padding: 0.75rem;
+  --editor-label-gap: 0.3rem;
+  --editor-label-margin: 0.6rem;
+  --editor-button-height: 2.5rem;
+  --editor-canvas-min: 220px;
+  --editor-canvas-height: 54vh;
+  --editor-canvas-max: 650px;
+  --editor-canvas-paper: #ddd1ab;
+  --editor-focus: #94541d;
+  --editor-preview-paper: #d4c2a0;
+  --editor-status-height: 7rem;
+  --editor-error: #922b19;
+  --editor-confirm-width: 90vw;
+  --editor-confirm-max: 36rem;
+}
+.map-editor-window {
+  /* Constrain both axes to the existing caps before computing the 16:9 work surface. */
+  --editor-frame-width: min(
+    var(--editor-screen-width),
+    var(--editor-max-width),
+    calc(var(--editor-screen-height) * var(--work-ratio))
+  );
+  overflow-wrap: anywhere;
+  width: var(--editor-frame-width);
+  max-width: var(--editor-screen-width);
+  height: calc(var(--editor-frame-width) / var(--work-ratio));
+  max-height: var(--editor-screen-height);
+  padding: var(--space);
+  box-sizing: border-box;
+  color: var(--ink);
+  background: var(--editor-paper);
+  border: var(--editor-border) solid var(--editor-edge);
+  border-radius: var(--editor-radius);
+  box-shadow: var(--editor-shadow);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.map-editor-window::backdrop {
+  background: var(--editor-backdrop);
+}
+.editor-toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--small-space);
+  margin-bottom: var(--small-space);
+}
+.editor-toolbar > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.editor-toolbar h2 {
+  flex: 1 1 var(--editor-title-min);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.editor-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(
+      var(--editor-sidebar-min),
+      var(--editor-sidebar-share)
+    );
+  gap: var(--space);
+  min-height: 0;
+}
+.editor-left,
+.editor-sidebar {
+  min-width: 0;
+}
+.editor-sidebar {
+  padding: var(--editor-sidebar-padding);
+  background: var(--editor-sidebar-paper);
+  border: var(--border) solid var(--editor-sidebar-edge);
+  overflow-wrap: anywhere;
+}
+.editor-sidebar label {
+  display: grid;
+  gap: var(--editor-label-gap);
+  margin-bottom: var(--editor-label-margin);
+}
+.editor-sidebar input,
+.editor-sidebar select {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.map-editor-window button {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-height: var(--editor-button-height);
+}
+.map-canvas {
+  display: block;
+  width: 100%;
+  height: clamp(var(--editor-canvas-min), var(--editor-canvas-height), var(--editor-canvas-max));
+  background: var(--editor-canvas-paper);
+  border: var(--border) solid var(--editor-edge);
+  touch-action: none;
+}
+.map-canvas:focus {
+  outline: var(--editor-border) solid var(--editor-focus);
+  outline-offset: var(--editor-border);
+}
+.editor-preview {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  background: var(--editor-preview-paper);
+  border: var(--border) dashed var(--editor-edge);
+}
+.editor-status,
+.editor-readout {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: var(--editor-status-height);
+  overflow: auto;
+}
+.editor-status {
+  color: var(--editor-error);
+}
+.editor-confirm {
+  max-width: min(var(--editor-confirm-width), var(--editor-confirm-max));
+  overflow-wrap: anywhere;
+}
+/* Character windows: CSS-pixel geometry keeps native text readable at all locales. */
+:root {
+  --card-width: 620px;
+  --card-height: 900px; /* ADR0023e: taller actual card, bounded by the usable viewport. */
+  --card-max-height: 90vh;
+  --card-details-max: 45%;
+  --card-grid-min-viewport: 35vh; /* Minimum specification viewport may yield on short screens. */
+  --card-grid-min-height: 180px; /* Two fixed ordinary rows; cells remain180×90. */
+  --card-margin: 12px;
+  --card-grid-height: 280px;
+  --card-border: #92704b;
+  --card-paper: #fbf2dd;
+  --card-header: #e2c697;
+  --card-shadow: 0 12px 36px #241c1466;
+  --card-layer: 20;
+}
+.card-window {
+  position: fixed;
+  z-index: var(--card-layer);
+  left: 30%;
+  top: 12%;
+  width: min(var(--card-width), calc(100vw - var(--card-margin) * 2));
+  height: min(var(--card-height), var(--card-max-height), calc(100vh - var(--card-margin) * 2));
+  display: flex;
+  flex-direction: column;
+  background: var(--card-paper);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--card-shadow);
+  color: #362a1e;
+}
+.card-titlebar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--card-margin);
+  padding: var(--card-margin);
+  background: var(--card-header);
+  cursor: move;
+  touch-action: none;
+  min-height: 0;
+  max-height: 35%;
+  overflow: auto;
+}
+.card-titlebar strong {
+  flex: 1;
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.card-titlebar-actions {
+  --card-titlebar-actions-max: 75%; /* Leave room for the card name and drag surface in narrow views. */
+  position: sticky;
+  inset-block-start: 0; /* Both controls stay reachable while a long title scrolls. */
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: var(--small-space);
+  max-inline-size: var(--card-titlebar-actions-max);
+}
+.card-token-actions {
+  display: flex;
+  min-inline-size: 0;
+}
+.card-token-actions:empty {
+  display: none;
+}
+.card-titlebar-actions button {
+  flex-shrink: 1;
+  min-inline-size: 0;
+  overflow-wrap: anywhere; /* Long labels wrap within the right-hand group without pushing Close offscreen. */
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  padding: var(--card-margin);
+  min-height: 0;
+  flex: 1;
+}
+.card-details {
+  flex: 0 1 auto;
+  min-height: 0;
+  max-height: var(--card-details-max);
+  overflow: auto;
+  overflow-anchor: none; /* Explicit offset restoration owns dynamic content changes. */
+}
+.card-mode {
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+.card-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+.card-window .card-field-title,
+.template-preview-cell .card-field-title {
+  font-weight: normal; /* Field labels use the same weight in the room and in the preview. */
+}
+.card-field input,
+.card-field textarea,
+.card-body select {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  font: inherit;
+}
+.card-field input[type="checkbox"] {
+  width: auto;
+  align-self: flex-start;
+}
+.card-checkboxes {
+  --card-checkboxes-per-row: 4; /* Fixed card and preview row capacity. */
+  --card-checkbox-number-gap: 0.1875rem; /* Keep each number close to its native checkbox. */
+  --card-checkbox-row-gap: 0.125rem; /* Fit two rows under one title in the fixed cell. */
+  display: grid;
+  grid-template-columns: repeat(var(--card-checkboxes-per-row), max-content);
+  gap: var(--card-checkbox-row-gap) var(--small-space);
+}
+.card-checkboxes .card-field {
+  flex-direction: row;
+  align-items: center;
+  gap: var(--card-checkbox-number-gap);
+}
+.card-checkboxes .card-field input {
+  align-self: center;
+  margin: 0; /* Native margins vary across browsers and otherwise widen each pair. */
+}
+.card-condition-value {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  align-items: center;
+  column-gap: var(--small-space);
+}
+.card-condition-value input[type="checkbox"] {
+  margin: 0;
+}
+.card-grid {
+  flex: 1 1 0; /* Distribute remaining space, independent of the full virtual canvas height. */
+  min-height: min(var(--card-grid-min-height), var(--card-grid-min-viewport));
+  overflow-anchor: none; /* Virtual row recycling must never become browser scroll anchoring. */
+  overflow: auto;
+  border: 1px solid var(--card-border);
+  margin-top: var(--card-margin);
+}
+.card-grid-canvas {
+  position: relative;
+}
+.card-grid-row {
+  position: absolute;
+  display: flex;
+  left: 0;
+}
+.card-cell {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  height: 100%;
+  padding: var(--small-space);
+  border: 1px solid var(--card-border);
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.card-cell textarea {
+  min-height: 100px;
+  height: 80%;
+  resize: vertical;
+}
+.card-formula {
+  display: block;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+.card-list-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--small-space);
+  padding-block: var(--small-space);
+  border-bottom: 1px solid var(--card-border);
+}
+.card-list-row > button:first-child {
+  flex-basis: 100%;
+  overflow-wrap: anywhere;
+}
+.card-dialog {
+  max-width: min(var(--card-width), 90vw);
+  overflow-wrap: anywhere;
+}
+.card-dialog select {
+  max-width: 100%;
+}
+.card-template-preview {
+  max-height: var(--card-grid-height);
+  overflow: auto;
+}
+/* Card-content controls wrap at readable text size; all dimensions reuse the existing card layout tokens. */
+.card-content-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--small-space);
+  margin-block: var(--card-margin);
+}
+.card-content-actions > p,
+.card-content-actions > label {
+  flex-basis: 100%;
+  overflow-wrap: anywhere;
+}
+.card-content-actions button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  max-width: 100%;
+}
+.card-content-actions select,
+.card-content-actions input {
+  min-width: 0;
+  max-width: 100%;
+}
+.card-image-preview {
+  max-height: var(--card-grid-height);
+  overflow: auto;
+  overflow-wrap: anywhere;
+  margin-block: var(--card-margin);
+}
+.card-image-preview canvas {
+  display: block;
+  max-width: 100%;
+  max-height: var(--card-grid-height);
+  object-fit: contain;
+}
+.card-image-preview.missing {
+  background: var(--placeholder-color, #800080);
+  color: white;
+  padding: var(--card-margin);
+}
+/* Named editor-stack breakpoint: 700 CSS px. Native media queries cannot resolve CSS custom properties. */
+@media (max-width: 700px) {
+  .editor-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .map-editor-window {
+    padding: var(--small-space);
+  }
+}
+/* Scene-local controls wrap translations and remain reachable above the canvas. */
+.token-menu,
+.object-menu {
+  position: absolute;
+  left: var(--space);
+  bottom: var(--token-menu-bottom);
+  z-index: var(--token-menu-layer);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--room-gap);
+  max-width: min(var(--token-menu-width), calc(100% - var(--space) * 2));
+  max-height: var(--token-menu-max-height);
+  overflow: auto;
+  padding: var(--room-padding);
+  background: var(--paper);
+  border: var(--border) solid var(--edge);
+}
+.token-menu[hidden],
+.object-menu[hidden] {
+  display: none;
+}
+.token-menu button,
+.object-menu button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.token-gesture-hint {
+  flex-basis: 100%;
+  overflow-wrap: anywhere;
+}
+
+/* HP lengths are identical for every token; CSS screen-space information always faces the camera. */
+:root {
+  --health-scale: 0.5; /* User-approved screen-space scale: half the previous panel width, height, text and border. */
+  --health-width-scale: 0.75; /* Relative to 0.35.7: panel and track are 75% as wide, while their heights stay unchanged. */
+  --health-width: max(
+    9rem,
+    36ch
+  ); /* One standard track width fits all three signed 32-bit purpose values, including separators. */
+  --health-track-height: 1.5rem; /* Screen-space height accommodates the common readable font. */
+  --health-ac-size: 1.75rem; /* Badge height preserves the previous normal panel height, while its width can fit full-size AC glyphs. */
+  --health-gap: 0.4rem; /* Horizontal separation between the track and independent circle. */
+  --health-label-padding: 0.25rem; /* Symmetric text clearance, including long signed AC. */
+  --health-label-color: #ffffff; /* All visible numeric labels use white. */
+  --health-label-shadow: 0 1px 2px var(--health-black); /* Contrast over either fill without another frame. */
+  --health-number-size: 1rem; /* Independent baseline font; measured glyph fitting selects the largest size inside each unchanged shape. */
+  --health-number-inset: 0.35px; /* Minimum clearance in rendered CSS pixels between glyphs and a track/badge's inner edge. */
+  --health-black: #080808;
+  --health-red: #bd3030;
+  --health-blue: #308dde;
+  --health-layer: 3;
+  --health-offset: 0.5rem; /* CSS gap below the actual projected rotation-circle edge; never a center offset. */
+  --health-opacity: 0.35;
+}
+.token-health-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden; /* Scene-attached information is clipped here at every edge, without moving its anchor. */
+  z-index: var(--health-layer);
+}
+.token-health {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: var(--health-gap);
+  width: max-content;
+  transform-origin: top center; /* Keep the complete scaled panel centered below the ring, with the original clearance. */
+  transform: translate(-50%, var(--health-offset))
+    scale(calc(var(--health-scale) * var(--health-width-scale)), var(--health-scale));
+  padding: var(--room-padding);
+  background: var(--paper-light);
+  border: var(--border) solid var(--edge);
+  border-radius: var(--radius);
+}
+.token-health[hidden] {
+  display: none;
+}
+.token-health.translucent {
+  opacity: var(--health-opacity);
+}
+.token-health-text {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding-inline: var(--health-label-padding);
+  white-space: nowrap;
+  color: var(--health-label-color);
+  text-shadow: var(--health-label-shadow);
+}
+.token-health-number {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max-content;
+  font-size: var(--health-number-size);
+  line-height: 1;
+  white-space: nowrap;
+  visibility: hidden; /* ResizeObserver reveals only fitted glyphs; no first-frame overflow. */
+  transform: translate(
+      calc(-50% + var(--health-number-offset-x, 0px)),
+      calc(-50% + var(--health-number-offset-y, 0px))
+    )
+    scale(
+      calc(var(--health-number-fit, 1) / var(--health-width-scale)),
+      var(--health-number-fit, 1)
+    ); /* Restore normal HP glyph proportions independently of the narrow panel. */
+}
+.token-health-number[data-fitted="true"] {
+  visibility: visible;
+}
+.token-health-track {
+  position: relative;
+  flex: none;
+  width: var(--health-width);
+  height: var(--health-track-height);
+  background: var(--health-black);
+}
+.token-health-red,
+.token-health-blue {
+  position: absolute;
+  inset: 0 auto 0 0;
+}
+.token-health-red {
+  background: var(--health-red);
+}
+.token-health-blue {
+  background: var(--health-blue);
+}
+.token-health-track,
+.token-health-ac {
+  position: relative; /* Absolute numbers do not change the bar or badge height. */
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+.token-health-ac {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: calc(
+    var(--health-ac-size) / var(--health-width-scale)
+  ); /* Counter the panel's horizontal squeeze so the rendered normal badge is square. */
+  height: var(--health-ac-size);
+  border-radius: 0;
+  border: var(--border) solid var(--health-red);
+  background: var(--brown);
+  color: var(--health-label-color);
+  white-space: nowrap;
+}
+.token-health-ac::before {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: var(
+    --health-track-height
+  ); /* CSS resolves the reference HP height even when a token has AC without HP. */
+  visibility: hidden;
+  pointer-events: none;
+}
+.token-health-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--small-space);
+  min-width: 0;
+  width: 100%;
+}
+.token-health-form label,
+.token-health-form small,
+.token-health-feedback {
+  flex-basis: 100%;
+  overflow-wrap: anywhere;
+  min-width: 0;
+  margin: 0;
+}
+.token-health-form input {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* Chapter24: room-owned HUD compositor shares one texture/hash; dimensions are CSS pixels. */
+:root {
+  --status-options-height: 11rem;
+  --status-warning-width: 20rem;
+  --status-warning-top: 3rem;
+  --status-image-layer: 1;
+  --status-notice-layer: 2;
+  --status-missing-color: #800080;
+  --status-missing-ink: #fff;
+  --status-opacity: 0.28;
+  --status-layer: 5;
+}
+.token-status-layer {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: var(--status-layer);
+}
+.scene-viewport .token-status-canvas {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--status-image-layer);
+}
+.token-status-strip {
+  position: absolute;
+  display: grid;
+  grid-template-columns: repeat(var(--status-columns), var(--status-edge));
+  gap: var(--status-gap);
+  padding: var(--status-padding);
+  width: max-content;
+  transform: translateX(-50%);
+  background: var(--paper);
+  border: 1px solid var(--edge);
+}
+.token-status-strip[hidden] {
+  display: none;
+}
+.token-status-slot {
+  width: var(--status-edge);
+  height: var(--status-edge);
+  display: inline-grid;
+  place-items: center;
+  pointer-events: auto;
+}
+.token-status-slot.missing {
+  background: var(--status-missing-color);
+  color: var(--status-missing-ink);
+}
+.token-status-strip.translucent {
+  opacity: var(--status-opacity);
+}
+.token-status-options {
+  width: 100%;
+  max-height: var(--status-options-height);
+  overflow: auto;
+  display: grid;
+  gap: var(--status-gap);
+}
+.token-status-options button {
+  display: flex;
+  align-items: center;
+  gap: var(--status-gap);
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.token-status-options button[aria-pressed="true"] {
+  outline: 1px solid var(--edge);
+  background: var(--paper-light);
+}
+.token-status-preview {
+  flex: 0 0 var(--status-edge);
+  width: var(--status-edge);
+  height: var(--status-edge);
+}
+.token-status-warning {
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.token-status-warning-banner {
+  position: absolute;
+  top: var(--status-warning-top);
+  right: var(--small-space);
+  z-index: var(--status-notice-layer);
+  max-width: var(--status-warning-width);
+  padding: var(--small-space);
+  background: var(--paper-light);
+  border: 1px solid var(--edge);
+  overflow-wrap: anywhere;
+}
+.token-status-warning-banner[hidden] {
+  display: none;
+}
+
+/* Chapter25: material forms remain within the existing sidebar in all languages. */
+.objects-panel {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.objects-panel label,
+.object-form label {
+  display: block;
+  white-space: normal;
+}
+.objects-panel input,
+.objects-panel select {
+  max-width: 100%;
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.object-preview {
+  display: block;
+  width: 100%;
+  height: 8rem;
+  object-fit: contain;
+  border: 1px dashed var(--ink);
+  margin-block: 0.5rem;
+}
+.object-form {
+  display: grid;
+  gap: 0.5rem;
+}
+
+/* Object settings stay inside the attached menu for long translations and online identities. */
+.object-menu .room-field {
+  flex-basis: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.object-menu {
+  --object-action-min-width: 80px; /* Readable minimum for the new attached actions, before viewport caps. */
+}
+.object-menu select {
+  max-width: 100%;
+  min-width: 0;
+}
+/* Long translated actions wrap onto separate rows rather than shrinking into single-character columns. */
+.object-menu > button {
+  flex-shrink: 0;
+  inline-size: max-content;
+  min-inline-size: min(100%, var(--object-action-min-width));
+  max-inline-size: 100%;
+  max-width: 100%;
+}
+.fog-controls {
+  --fog-control-max-height: 8rem; /* Long translations scroll within each new control rather than occupying the entire toolbar. */
+  display: flex;
+  flex-direction: column;
+  gap: var(--toolbar-toggle-inset);
+  min-width: 0;
+  flex-shrink: 0;
+}
+.fog-controls button {
+  inline-size: 100%;
+  max-inline-size: 100%;
+  max-block-size: var(--fog-control-max-height);
+  overflow: auto;
+  flex-shrink: 0;
+}
+.fog-controls[hidden] {
+  display: none;
+}
+.fog-lock-label {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  max-width: 100%;
+  background: var(--paper-light);
+  color: var(--brown);
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+/* Music shares existing typography, colors and spacing; long names/errors wrap inside the sidebar. */
+.music-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+  min-width: 0;
+}
+.music-panel select,
+.music-panel input[type="range"] {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.music-current {
+  background: var(--paper);
+  padding: var(--small-space);
+  overflow-wrap: anywhere;
+}
+.music-current p {
+  margin-block: var(--small-space);
+}
+.music-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--small-space);
+}
+.music-errors,
+.music-notice {
+  overflow-wrap: anywhere;
+}
+.music-notice[hidden],
+.music-panel [hidden] {
+  display: none;
+}
+/* Native range inputs otherwise add UA horizontal margins outside their 100% width. */
+.music-panel input[type="range"] {
+  margin-inline: 0;
+}
+/* Save controls retain readable wrapping inside the existing fixed-width sidebar. */
+.save-panel {
+  --save-gap: 0.5rem; /* Space between independent file/settings controls. */
+  display: grid;
+  grid-template-columns: minmax(
+    0,
+    1fr
+  ); /* Native file chooser intrinsic width must not expand a narrow translated sidebar. */
+  gap: var(--save-gap);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.save-panel > * {
+  min-width: 0; /* Labels and status text may wrap inside the fixed workspace sidebar. */
+}
+.save-panel input[type="file"] {
+  width: 100%; /* Browser keeps the selected filename within its own native control. */
+  box-sizing: border-box;
+}
+.save-panel select,
+.save-panel button,
+.save-panel input,
+.save-panel progress {
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.save-panel select {
+  width: 100%;
+}
+.save-entry {
+  border-bottom: 1px solid var(--brown); /* Same one-pixel divider as existing panels. */
+}
+.exports-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.exports-panel select,
+.exports-panel progress {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.exports-panel button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.card-save-controls {
+  display: flex;
+  flex-direction: column;
+  gap: var(--small-space);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.card-save-controls[hidden],
+.card-save-controls [hidden] {
+  display: none;
+}
+.card-save-controls progress {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+.card-save-controls button {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Security incidents remain readable for long translations and narrow windows. */
+.security-dialog {
+  width: min(36rem, calc(100vw - 2rem));
+  height: fit-content; /* Native modal has both block insets set; auto would stretch it to viewport height. */
+  min-height: 0;
+  max-width: min(36rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 2rem);
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+/* Optional network assistance stays inside the existing scrollable GM panel. */
+.network-guide-content {
+  overflow-wrap: anywhere;
+  min-width: 0;
+  border-inline-start: 2px solid var(--brown);
+  padding-inline-start: 0.8rem;
+}
+.network-guide-content[hidden] {
+  display: none;
+}
+.network-guide-content input[type="checkbox"] {
+  width: auto;
+}
+.network-guide-content .network-manual-toggle {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
+.network-guide-content .network-manual-toggle input {
+  flex: 0 0 auto;
+  margin: 0;
+}
